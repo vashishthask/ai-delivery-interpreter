@@ -1,0 +1,2499 @@
+Issue Key,Summary,Issue Type,Priority,Status,Entered,Exited,Duration (days)
+ITEM-001,,Improvement,Major,Beta Ready,,,6.9
+ITEM-001,,Improvement,Major,Beta Review,,,3.0
+ITEM-001,,Improvement,Major,Open,,,22.2
+ITEM-001,,Improvement,Major,Prod Ready,,,36.0
+ITEM-001,,Improvement,Major,QA Review,,,7.9
+ITEM-001,,Improvement,Major,UAT READY,,,5.0
+ITEM-001,,Improvement,Major,UAT Review,,,21.1
+ITEM-002,,Improvement,Major,Beta Ready,,,2.9
+ITEM-002,,Improvement,Major,Beta Review,,,18.0
+ITEM-002,,Improvement,Major,In Dev,,,1.1
+ITEM-002,,Improvement,Major,Open,,,29.0
+ITEM-002,,Improvement,Major,Prod Ready,,,67.2
+ITEM-002,,Improvement,Major,QA Review,,,7.7
+ITEM-002,,Improvement,Major,UAT READY,,,0.1
+ITEM-002,,Improvement,Major,UAT Review,,,53.0
+ITEM-003,,Story,Major,In Dev,,,12.7
+ITEM-003,,Story,Major,Open,,,12.2
+ITEM-003,,Story,Major,Prod Ready,,,5.8
+ITEM-003,,Story,Major,QA Review,,,1.2
+ITEM-004,,Improvement,Major,Beta Ready,,,0.1
+ITEM-004,,Improvement,Major,Beta Review,,,8.1
+ITEM-004,,Improvement,Major,Open,,,18.8
+ITEM-004,,Improvement,Major,Prod Ready,,,7.0
+ITEM-004,,Improvement,Major,QA Review,,,86.1
+ITEM-004,,Improvement,Major,UAT READY,,,0.8
+ITEM-004,,Improvement,Major,UAT Review,,,5.0
+ITEM-005,,Improvement,Major,Beta Ready,,,2.1
+ITEM-005,,Improvement,Major,Beta Review,,,8.0
+ITEM-005,,Improvement,Major,Open,,,12.1
+ITEM-005,,Improvement,Major,Prod Ready,,,7.0
+ITEM-005,,Improvement,Major,QA Review,,,85.9
+ITEM-005,,Improvement,Major,UAT READY,,,1.0
+ITEM-005,,Improvement,Major,UAT Review,,,3.1
+ITEM-006,,Improvement,Major,Beta Ready,,,4.1
+ITEM-006,,Improvement,Major,Beta Review,,,2.0
+ITEM-006,,Improvement,Major,In Dev,,,11.0
+ITEM-006,,Improvement,Major,Open,,,41.8
+ITEM-006,,Improvement,Major,Prod Ready,,,17.1
+ITEM-006,,Improvement,Major,QA Review,,,29.9
+ITEM-006,,Improvement,Major,UAT READY,,,5.0
+ITEM-006,,Improvement,Major,UAT Review,,,65.2
+ITEM-007,,Improvement,Major,Beta Ready,,,0.8
+ITEM-007,,Improvement,Major,Beta Review,,,3.0
+ITEM-007,,Improvement,Major,Open,,,0.2
+ITEM-007,,Improvement,Major,Prod Ready,,,3.3
+ITEM-007,,Improvement,Major,UAT Review,,,2.9
+ITEM-008,,Improvement,Major,Beta Ready,,,0.2
+ITEM-008,,Improvement,Major,Beta Review,,,0.1
+ITEM-008,,Improvement,Major,Open,,,4.3
+ITEM-008,,Improvement,Major,Prod Ready,,,1.0
+ITEM-008,,Improvement,Major,QA Review,,,5.0
+ITEM-008,,Improvement,Major,UAT READY,,,0.1
+ITEM-008,,Improvement,Major,UAT Review,,,5.6
+ITEM-009,,Improvement,Major,Beta Ready,,,0.1
+ITEM-009,,Improvement,Major,Beta Review,,,0.1
+ITEM-009,,Improvement,Major,Open,,,0.2
+ITEM-009,,Improvement,Major,Prod Ready,,,2.2
+ITEM-009,,Improvement,Major,QA Review,,,0.1
+ITEM-009,,Improvement,Major,UAT Review,,,0.7
+ITEM-010,,Improvement,Major,Beta Ready,,,0.1
+ITEM-010,,Improvement,Major,Beta Review,,,0.8
+ITEM-010,,Improvement,Major,Open,,,0.2
+ITEM-010,,Improvement,Major,Prod Ready,,,1.3
+ITEM-010,,Improvement,Major,UAT READY,,,0.7
+ITEM-011,,Improvement,Major,Beta Ready,,,1.7
+ITEM-011,,Improvement,Major,Beta Review,,,35.1
+ITEM-011,,Improvement,Major,In Dev,,,8.0
+ITEM-011,,Improvement,Major,Open,,,35.1
+ITEM-011,,Improvement,Major,Prod Ready,,,7.2
+ITEM-011,,Improvement,Major,QA Review,,,6.9
+ITEM-011,,Improvement,Major,UAT READY,,,0.9
+ITEM-011,,Improvement,Major,UAT Review,,,48.2
+ITEM-012,,Improvement,Major,Beta Ready,,,0.8
+ITEM-012,,Improvement,Major,Beta Review,,,4.3
+ITEM-012,,Improvement,Major,Open,,,1.0
+ITEM-012,,Improvement,Major,Prod Ready,,,2.0
+ITEM-012,,Improvement,Major,QA Review,,,0.1
+ITEM-012,,Improvement,Major,UAT Review,,,2.0
+ITEM-013,,New Feature,Major,Beta Ready,,,1.0
+ITEM-013,,New Feature,Major,Beta Review,,,6.9
+ITEM-013,,New Feature,Major,In Dev,,,15.2
+ITEM-013,,New Feature,Major,Open,,,1.9
+ITEM-013,,New Feature,Major,Prod Ready,,,23.8
+ITEM-013,,New Feature,Major,QA Review,,,13.0
+ITEM-013,,New Feature,Major,UAT READY,,,1.8
+ITEM-013,,New Feature,Major,UAT Review,,,10.1
+ITEM-014,,Improvement,Major,Beta Ready,,,12.9
+ITEM-014,,Improvement,Major,Beta Review,,,49.2
+ITEM-014,,Improvement,Major,In Dev,,,4.3
+ITEM-014,,Improvement,Major,Open,,,44.8
+ITEM-014,,Improvement,Major,Prod Ready,,,14.7
+ITEM-014,,Improvement,Major,QA Review,,,1.0
+ITEM-014,,Improvement,Major,UAT READY,,,1.0
+ITEM-014,,Improvement,Major,UAT Review,,,22.9
+ITEM-015,,Improvement,Major,Open,,,1.0
+ITEM-015,,Improvement,Major,QA Review,,,1.0
+ITEM-016,,Improvement,Major,Beta Ready,,,18.1
+ITEM-016,,Improvement,Major,Beta Review,,,55.7
+ITEM-016,,Improvement,Major,In Dev,,,18.0
+ITEM-016,,Improvement,Major,Open,,,23.9
+ITEM-016,,Improvement,Major,Prod Ready,,,14.0
+ITEM-016,,Improvement,Major,QA Review,,,2.2
+ITEM-016,,Improvement,Major,UAT READY,,,1.9
+ITEM-016,,Improvement,Major,UAT Review,,,66.0
+ITEM-017,,Improvement,Major,In Dev,,,22.2
+ITEM-017,,Improvement,Major,Open,,,6.0
+ITEM-017,,Improvement,Major,QA Review,,,13.6
+ITEM-018,,Improvement,Major,Beta Ready,,,11.1
+ITEM-018,,Improvement,Major,Beta Review,,,2.8
+ITEM-018,,Improvement,Major,In Dev,,,4.2
+ITEM-018,,Improvement,Major,Open,,,104.9
+ITEM-018,,Improvement,Major,Prod Ready,,,8.3
+ITEM-018,,Improvement,Major,QA Review,,,20.8
+ITEM-018,,Improvement,Major,UAT READY,,,0.9
+ITEM-018,,Improvement,Major,UAT Review,,,28.1
+ITEM-019,,Improvement,Major,Beta Ready,,,0.6
+ITEM-019,,Improvement,Major,Beta Review,,,1.0
+ITEM-019,,Improvement,Major,Open,,,40.9
+ITEM-019,,Improvement,Major,Prod Ready,,,9.1
+ITEM-019,,Improvement,Major,QA Review,,,19.3
+ITEM-019,,Improvement,Major,UAT Review,,,1.1
+ITEM-020,,New Feature,Major,Open,,,3.3
+ITEM-020,,New Feature,Major,Prod Ready,,,1.2
+ITEM-020,,New Feature,Major,QA Review,,,0.6
+ITEM-020,,New Feature,Major,UAT Review,,,0.1
+ITEM-021,,Improvement,Major,Beta Ready,,,3.1
+ITEM-021,,Improvement,Major,Beta Review,,,44.8
+ITEM-021,,Improvement,Major,Open,,,11.3
+ITEM-021,,Improvement,Major,Prod Ready,,,3.3
+ITEM-021,,Improvement,Major,QA Review,,,2.9
+ITEM-021,,Improvement,Major,UAT READY,,,0.1
+ITEM-021,,Improvement,Major,UAT Review,,,10.6
+ITEM-022,,Improvement,Major,Beta Ready,,,10.1
+ITEM-022,,Improvement,Major,Beta Review,,,59.9
+ITEM-022,,Improvement,Major,In Dev,,,18.0
+ITEM-022,,Improvement,Major,Open,,,20.0
+ITEM-022,,Improvement,Major,Prod Ready,,,9.8
+ITEM-022,,Improvement,Major,QA Review,,,3.1
+ITEM-022,,Improvement,Major,UAT READY,,,1.1
+ITEM-022,,Improvement,Major,UAT Review,,,74.0
+ITEM-023,,Improvement,Major,Beta Ready,,,1.2
+ITEM-023,,Improvement,Major,Beta Review,,,3.9
+ITEM-023,,Improvement,Major,In Dev,,,0.6
+ITEM-023,,Improvement,Major,Open,,,3.2
+ITEM-023,,Improvement,Major,Prod Ready,,,10.0
+ITEM-023,,Improvement,Major,QA Review,,,0.2
+ITEM-023,,Improvement,Major,UAT READY,,,0.2
+ITEM-023,,Improvement,Major,UAT Review,,,0.7
+ITEM-024,,Story,Major,In Dev,,,137.8
+ITEM-024,,Story,Major,Prod Ready,,,22.3
+ITEM-024,,Story,Major,QA Review,,,0.9
+ITEM-025,,Improvement,Major,Beta Ready,,,28.1
+ITEM-025,,Improvement,Major,Beta Review,,,55.7
+ITEM-025,,Improvement,Major,In Dev,,,4.1
+ITEM-025,,Improvement,Major,Open,,,30.0
+ITEM-025,,Improvement,Major,Prod Ready,,,14.0
+ITEM-025,,Improvement,Major,QA Review,,,4.0
+ITEM-025,,Improvement,Major,UAT READY,,,0.2
+ITEM-025,,Improvement,Major,UAT Review,,,56.0
+ITEM-026,,Improvement,Major,Beta Ready,,,0.2
+ITEM-026,,Improvement,Major,Beta Review,,,0.6
+ITEM-026,,Improvement,Major,Open,,,6.2
+ITEM-026,,Improvement,Major,Prod Ready,,,8.3
+ITEM-026,,Improvement,Major,QA Review,,,0.7
+ITEM-026,,Improvement,Major,UAT Review,,,0.2
+ITEM-027,,Improvement,Major,Beta Ready,,,10.9
+ITEM-027,,Improvement,Major,Beta Review,,,58.0
+ITEM-027,,Improvement,Major,Open,,,8.2
+ITEM-027,,Improvement,Major,Prod Ready,,,11.8
+ITEM-027,,Improvement,Major,QA Review,,,1.7
+ITEM-027,,Improvement,Major,UAT READY,,,0.1
+ITEM-027,,Improvement,Major,UAT Review,,,104.2
+ITEM-028,,Improvement,Major,Beta Review,,,0.3
+ITEM-028,,Improvement,Major,Open,,,68.9
+ITEM-028,,Improvement,Major,Prod Ready,,,0.6
+ITEM-028,,Improvement,Major,QA Review,,,5.0
+ITEM-028,,Improvement,Major,UAT READY,,,2.0
+ITEM-028,,Improvement,Major,UAT Review,,,7.3
+ITEM-029,,Improvement,Major,Beta Ready,,,0.4
+ITEM-029,,Improvement,Major,Beta Review,,,0.7
+ITEM-029,,Improvement,Major,In Dev,,,4.9
+ITEM-029,,Improvement,Major,Open,,,22.1
+ITEM-029,,Improvement,Major,Prod Ready,,,6.1
+ITEM-029,,Improvement,Major,QA Review,,,5.0
+ITEM-029,,Improvement,Major,UAT READY,,,1.0
+ITEM-029,,Improvement,Major,UAT Review,,,1.9
+ITEM-030,,Improvement,Major,Beta Ready,,,0.2
+ITEM-030,,Improvement,Major,Beta Review,,,0.8
+ITEM-030,,Improvement,Major,Open,,,36.0
+ITEM-030,,Improvement,Major,Prod Ready,,,0.3
+ITEM-030,,Improvement,Major,QA Review,,,0.2
+ITEM-030,,Improvement,Major,UAT READY,,,0.2
+ITEM-030,,Improvement,Major,UAT Review,,,0.6
+ITEM-031,,Story,Major,Open,,,29.2
+ITEM-031,,Story,Major,Prod Ready,,,17.9
+ITEM-031,,Story,Major,QA Review,,,64.9
+ITEM-032,,Improvement,Major,Open,,,1.1
+ITEM-032,,Improvement,Major,QA Review,,,0.8
+ITEM-033,,Improvement,Major,Open,,,8.9
+ITEM-033,,Improvement,Major,QA Review,,,0.1
+ITEM-034,,Improvement,Major,Code Review,,,13.9
+ITEM-034,,Improvement,Major,QA Review,,,50.2
+ITEM-034,,Improvement,Major,UAT READY,,,2.0
+ITEM-034,,Improvement,Major,UAT Review,,,201.0
+ITEM-035,,Improvement,Critical,Beta Ready,,,0.1
+ITEM-035,,Improvement,Critical,In Dev,,,4.1
+ITEM-035,,Improvement,Critical,Open,,,65.8
+ITEM-035,,Improvement,Critical,Prod Ready,,,3.0
+ITEM-035,,Improvement,Critical,UAT Review,,,0.1
+ITEM-036,,Improvement,Major,Beta Ready,,,7.0
+ITEM-036,,Improvement,Major,Beta Review,,,93.0
+ITEM-036,,Improvement,Major,Open,,,13.0
+ITEM-036,,Improvement,Major,Prod Ready,,,13.1
+ITEM-036,,Improvement,Major,UAT Review,,,57.2
+ITEM-037,,Improvement,Major,Beta Ready,,,0.1
+ITEM-037,,Improvement,Major,Beta Review,,,3.0
+ITEM-037,,Improvement,Major,Open,,,13.0
+ITEM-037,,Improvement,Major,Prod Ready,,,14.0
+ITEM-037,,Improvement,Major,UAT Review,,,20.1
+ITEM-038,,Improvement,Major,Beta Review,,,1.2
+ITEM-038,,Improvement,Major,Open,,,3.1
+ITEM-038,,Improvement,Major,Prod Ready,,,1.1
+ITEM-038,,Improvement,Major,UAT READY,,,0.2
+ITEM-038,,Improvement,Major,UAT Review,,,0.7
+ITEM-039,,Improvement,Major,Beta Ready,,,1.9
+ITEM-039,,Improvement,Major,Beta Review,,,1.2
+ITEM-039,,Improvement,Major,Code Review,,,0.2
+ITEM-039,,Improvement,Major,In Dev,,,0.2
+ITEM-039,,Improvement,Major,Prod Ready,,,71.0
+ITEM-039,,Improvement,Major,QA Review,,,4.6
+ITEM-039,,Improvement,Major,UAT READY,,,0.2
+ITEM-039,,Improvement,Major,UAT Review,,,68.0
+ITEM-040,,Improvement,Major,Beta Ready,,,36.1
+ITEM-040,,Improvement,Major,Beta Review,,,19.9
+ITEM-040,,Improvement,Major,Code Review,,,0.8
+ITEM-040,,Improvement,Major,In Dev,,,0.3
+ITEM-040,,Improvement,Major,Open,,,3.0
+ITEM-040,,Improvement,Major,Prod Ready,,,18.2
+ITEM-040,,Improvement,Major,QA Review,,,2.0
+ITEM-040,,Improvement,Major,UAT READY,,,0.1
+ITEM-040,,Improvement,Major,UAT Review,,,67.1
+ITEM-041,,Improvement,Major,Beta Ready,,,0.7
+ITEM-041,,Improvement,Major,Beta Review,,,0.1
+ITEM-041,,Improvement,Major,In Dev,,,14.9
+ITEM-041,,Improvement,Major,Open,,,36.2
+ITEM-041,,Improvement,Major,Prod Ready,,,65.2
+ITEM-041,,Improvement,Major,QA Review,,,5.9
+ITEM-041,,Improvement,Major,UAT READY,,,1.0
+ITEM-041,,Improvement,Major,UAT Review,,,20.2
+ITEM-042,,Improvement,Major,Beta Review,,,1.0
+ITEM-042,,Improvement,Major,Code Review,,,0.3
+ITEM-042,,Improvement,Major,In Dev,,,7.9
+ITEM-042,,Improvement,Major,Open,,,36.0
+ITEM-042,,Improvement,Major,Prod Ready,,,65.1
+ITEM-042,,Improvement,Major,QA Review,,,12.8
+ITEM-042,,Improvement,Major,UAT READY,,,0.2
+ITEM-042,,Improvement,Major,UAT Review,,,20.8
+ITEM-043,,Improvement,Major,Beta Ready,,,4.3
+ITEM-043,,Improvement,Major,Beta Review,,,0.7
+ITEM-043,,Improvement,Major,In Dev,,,6.8
+ITEM-043,,Improvement,Major,Open,,,37.2
+ITEM-043,,Improvement,Major,Prod Ready,,,10.0
+ITEM-043,,Improvement,Major,QA Review,,,13.0
+ITEM-043,,Improvement,Major,UAT READY,,,1.1
+ITEM-043,,Improvement,Major,UAT Review,,,14.9
+ITEM-044,,Improvement,Major,Beta Ready,,,0.8
+ITEM-044,,Improvement,Major,Beta Review,,,17.2
+ITEM-044,,Improvement,Major,In Dev,,,7.1
+ITEM-044,,Improvement,Major,Open,,,59.8
+ITEM-044,,Improvement,Major,Prod Ready,,,10.7
+ITEM-044,,Improvement,Major,QA Review,,,33.1
+ITEM-044,,Improvement,Major,UAT READY,,,2.1
+ITEM-044,,Improvement,Major,UAT Review,,,20.0
+ITEM-045,,Improvement,Major,Beta Ready,,,0.1
+ITEM-045,,Improvement,Major,Beta Review,,,2.2
+ITEM-045,,Improvement,Major,Open,,,0.1
+ITEM-045,,Improvement,Major,UAT Review,,,0.6
+ITEM-046,,Improvement,Major,Beta Ready,,,0.2
+ITEM-046,,Improvement,Major,Open,,,3.4
+ITEM-046,,Improvement,Major,Prod Ready,,,2.0
+ITEM-046,,Improvement,Major,QA Review,,,2.9
+ITEM-046,,Improvement,Major,UAT READY,,,0.1
+ITEM-046,,Improvement,Major,UAT Review,,,0.6
+ITEM-047,,Improvement,Major,Beta Ready,,,4.9
+ITEM-047,,Improvement,Major,Beta Review,,,28.3
+ITEM-047,,Improvement,Major,In Dev,,,0.7
+ITEM-047,,Improvement,Major,Open,,,1.2
+ITEM-047,,Improvement,Major,Prod Ready,,,45.7
+ITEM-047,,Improvement,Major,QA Review,,,1.1
+ITEM-047,,Improvement,Major,UAT READY,,,3.0
+ITEM-047,,Improvement,Major,UAT Review,,,2.0
+ITEM-048,,Improvement,Major,Beta Ready,,,1.9
+ITEM-048,,Improvement,Major,Beta Review,,,63.2
+ITEM-048,,Improvement,Major,In Dev,,,0.3
+ITEM-048,,Improvement,Major,Open,,,0.8
+ITEM-048,,Improvement,Major,Prod Ready,,,71.0
+ITEM-048,,Improvement,Major,QA Review,,,5.8
+ITEM-048,,Improvement,Major,UAT READY,,,0.1
+ITEM-048,,Improvement,Major,UAT Review,,,0.1
+ITEM-049,,Improvement,Major,Beta Ready,,,5.6
+ITEM-049,,Improvement,Major,Beta Review,,,24.5
+ITEM-049,,Improvement,Major,In Dev,,,0.7
+ITEM-049,,Improvement,Major,Open,,,1.0
+ITEM-049,,Improvement,Major,Prod Ready,,,42.8
+ITEM-049,,Improvement,Major,QA Review,,,0.3
+ITEM-049,,Improvement,Major,UAT READY,,,3.8
+ITEM-049,,Improvement,Major,UAT Review,,,1.1
+ITEM-050,,Improvement,Minor,Open,,,0.1
+ITEM-050,,Improvement,Minor,QA Review,,,1.7
+ITEM-051,,Improvement,Major,Beta Ready,,,13.7
+ITEM-051,,Improvement,Major,Beta Review,,,36.2
+ITEM-051,,Improvement,Major,In Dev,,,67.2
+ITEM-051,,Improvement,Major,Open,,,50.8
+ITEM-051,,Improvement,Major,Prod Ready,,,112.1
+ITEM-051,,Improvement,Major,QA Review,,,27.9
+ITEM-051,,Improvement,Major,UAT READY,,,5.2
+ITEM-051,,Improvement,Major,UAT Review,,,30.0
+ITEM-052,,Improvement,Major,Beta Ready,,,1.9
+ITEM-052,,Improvement,Major,Beta Review,,,41.1
+ITEM-052,,Improvement,Major,In Dev,,,47.7
+ITEM-052,,Improvement,Major,Open,,,75.6
+ITEM-052,,Improvement,Major,Prod Ready,,,167.3
+ITEM-052,,Improvement,Major,QA Review,,,24.6
+ITEM-052,,Improvement,Major,UAT READY,,,0.5
+ITEM-052,,Improvement,Major,UAT Review,,,39.7
+ITEM-053,,Improvement,Major,Beta Review,,,35.1
+ITEM-053,,Improvement,Major,In Dev,,,34.7
+ITEM-053,,Improvement,Major,Open,,,89.1
+ITEM-053,,Improvement,Major,Prod Ready,,,167.3
+ITEM-053,,Improvement,Major,QA Review,,,24.3
+ITEM-053,,Improvement,Major,UAT READY,,,2.7
+ITEM-053,,Improvement,Major,UAT Review,,,45.1
+ITEM-054,,Improvement,Major,QA Review,,,13.8
+ITEM-054,,Improvement,Major,UAT READY,,,3.1
+ITEM-054,,Improvement,Major,UAT Review,,,191.8
+ITEM-055,,New Feature,Major,Beta Ready,,,0.8
+ITEM-055,,New Feature,Major,Beta Review,,,0.1
+ITEM-055,,New Feature,Major,In Dev,,,3.9
+ITEM-055,,New Feature,Major,Prod Ready,,,0.8
+ITEM-055,,New Feature,Major,UAT Review,,,11.9
+ITEM-056,,Story,Major,In Dev,,,18.3
+ITEM-056,,Story,Major,Open,,,73.0
+ITEM-056,,Story,Major,Prod Ready,,,8.1
+ITEM-056,,Story,Major,QA Review,,,22.7
+ITEM-057,,Improvement,Major,Beta Ready,,,2.8
+ITEM-057,,Improvement,Major,Beta Review,,,17.2
+ITEM-057,,Improvement,Major,In Dev,,,10.3
+ITEM-057,,Improvement,Major,Open,,,1.0
+ITEM-057,,Improvement,Major,Prod Ready,,,7.1
+ITEM-057,,Improvement,Major,QA Review,,,31.8
+ITEM-057,,Improvement,Major,UAT READY,,,0.2
+ITEM-057,,Improvement,Major,UAT Review,,,14.0
+ITEM-058,,Improvement,Major,Beta Ready,,,1.0
+ITEM-058,,Improvement,Major,Beta Review,,,47.8
+ITEM-058,,Improvement,Major,In Dev,,,13.3
+ITEM-058,,Improvement,Major,Open,,,32.8
+ITEM-058,,Improvement,Major,Prod Ready,,,0.2
+ITEM-058,,Improvement,Major,QA Review,,,62.9
+ITEM-058,,Improvement,Major,UAT READY,,,1.0
+ITEM-058,,Improvement,Major,UAT Review,,,1.0
+ITEM-059,,Improvement,Major,Beta Ready,,,1.0
+ITEM-059,,Improvement,Major,Beta Review,,,47.8
+ITEM-059,,Improvement,Major,In Dev,,,11.3
+ITEM-059,,Improvement,Major,Open,,,34.8
+ITEM-059,,Improvement,Major,Prod Ready,,,0.2
+ITEM-059,,Improvement,Major,QA Review,,,62.9
+ITEM-059,,Improvement,Major,UAT READY,,,1.0
+ITEM-059,,Improvement,Major,UAT Review,,,1.0
+ITEM-060,,Improvement,Major,Beta Ready,,,1.0
+ITEM-060,,Improvement,Major,Beta Review,,,47.8
+ITEM-060,,Improvement,Major,In Dev,,,11.3
+ITEM-060,,Improvement,Major,Open,,,34.8
+ITEM-060,,Improvement,Major,Prod Ready,,,0.2
+ITEM-060,,Improvement,Major,QA Review,,,62.9
+ITEM-060,,Improvement,Major,UAT READY,,,1.0
+ITEM-060,,Improvement,Major,UAT Review,,,1.0
+ITEM-061,,Improvement,Major,Beta Ready,,,3.1
+ITEM-061,,Improvement,Major,Beta Review,,,28.6
+ITEM-061,,Improvement,Major,Open,,,114.8
+ITEM-061,,Improvement,Major,Prod Ready,,,3.3
+ITEM-061,,Improvement,Major,UAT Review,,,3.1
+ITEM-062,,Story,Major,Beta Ready,,,0.7
+ITEM-062,,Story,Major,Beta Review,,,42.1
+ITEM-062,,Story,Major,Prod Ready,,,21.9
+ITEM-062,,Story,Major,UAT Review,,,112.0
+ITEM-063,,New Feature,Major,Beta Ready,,,7.2
+ITEM-063,,New Feature,Major,Beta Review,,,43.0
+ITEM-063,,New Feature,Major,Open,,,462.0
+ITEM-063,,New Feature,Major,Prod Ready,,,7.8
+ITEM-064,,Improvement,Major,Beta Ready,,,4.8
+ITEM-064,,Improvement,Major,Beta Review,,,29.3
+ITEM-064,,Improvement,Major,In Dev,,,26.8
+ITEM-064,,Improvement,Major,Open,,,81.0
+ITEM-064,,Improvement,Major,Prod Ready,,,12.8
+ITEM-064,,Improvement,Major,QA Review,,,35.3
+ITEM-064,,Improvement,Major,UAT READY,,,0.8
+ITEM-064,,Improvement,Major,UAT Review,,,20.1
+ITEM-065,,Improvement,Major,Beta Ready,,,0.2
+ITEM-065,,Improvement,Major,Beta Review,,,33.8
+ITEM-065,,Improvement,Major,In Dev,,,27.0
+ITEM-065,,Improvement,Major,Open,,,80.8
+ITEM-065,,Improvement,Major,Prod Ready,,,11.9
+ITEM-065,,Improvement,Major,QA Review,,,35.1
+ITEM-065,,Improvement,Major,UAT READY,,,0.9
+ITEM-065,,Improvement,Major,UAT Review,,,21.1
+ITEM-066,,Improvement,Major,Beta Ready,,,3.9
+ITEM-066,,Improvement,Major,Beta Review,,,30.0
+ITEM-066,,Improvement,Major,In Dev,,,0.8
+ITEM-066,,Improvement,Major,Open,,,107.8
+ITEM-066,,Improvement,Major,Prod Ready,,,12.0
+ITEM-066,,Improvement,Major,QA Review,,,34.4
+ITEM-066,,Improvement,Major,UAT READY,,,0.7
+ITEM-066,,Improvement,Major,UAT Review,,,21.0
+ITEM-067,,Improvement,Major,Beta Review,,,2.7
+ITEM-067,,Improvement,Major,In Dev,,,0.2
+ITEM-067,,Improvement,Major,Open,,,1.8
+ITEM-067,,Improvement,Major,Prod Ready,,,10.2
+ITEM-067,,Improvement,Major,QA Review,,,0.9
+ITEM-067,,Improvement,Major,UAT READY,,,0.1
+ITEM-067,,Improvement,Major,UAT Review,,,0.1
+ITEM-068,,Improvement,Major,Beta Ready,,,1.5
+ITEM-068,,Improvement,Major,Beta Review,,,0.1
+ITEM-068,,Improvement,Major,In Dev,,,0.2
+ITEM-068,,Improvement,Major,Open,,,6.8
+ITEM-068,,Improvement,Major,QA Review,,,4.9
+ITEM-068,,Improvement,Major,UAT READY,,,0.1
+ITEM-068,,Improvement,Major,UAT Review,,,1.1
+ITEM-069,,Improvement,Major,Beta Review,,,1.7
+ITEM-069,,Improvement,Major,In Dev,,,0.7
+ITEM-069,,Improvement,Major,Open,,,0.1
+ITEM-069,,Improvement,Major,Prod Ready,,,6.3
+ITEM-069,,Improvement,Major,UAT Review,,,0.1
+ITEM-070,,Improvement,Major,Beta Ready,,,11.1
+ITEM-070,,Improvement,Major,Beta Review,,,5.1
+ITEM-070,,Improvement,Major,Code Review,,,29.2
+ITEM-070,,Improvement,Major,In Dev,,,27.0
+ITEM-070,,Improvement,Major,Open,,,30.8
+ITEM-070,,Improvement,Major,Prod Ready,,,21.7
+ITEM-070,,Improvement,Major,QA Review,,,6.0
+ITEM-070,,Improvement,Major,UAT READY,,,2.0
+ITEM-070,,Improvement,Major,UAT Review,,,2.9
+ITEM-071,,Improvement,Major,Beta Ready,,,0.2
+ITEM-071,,Improvement,Major,Beta Review,,,1.7
+ITEM-071,,Improvement,Major,Code Review,,,3.1
+ITEM-071,,Improvement,Major,Open,,,17.8
+ITEM-071,,Improvement,Major,Prod Ready,,,1.2
+ITEM-071,,Improvement,Major,QA Review,,,6.9
+ITEM-071,,Improvement,Major,UAT READY,,,1.0
+ITEM-071,,Improvement,Major,UAT Review,,,5.9
+ITEM-072,,Improvement,Major,Beta Review,,,1.0
+ITEM-072,,Improvement,Major,Open,,,16.8
+ITEM-072,,Improvement,Major,Prod Ready,,,2.8
+ITEM-072,,Improvement,Major,QA Review,,,6.0
+ITEM-072,,Improvement,Major,UAT READY,,,2.0
+ITEM-072,,Improvement,Major,UAT Review,,,3.0
+ITEM-073,,Improvement,Major,Beta Review,,,5.0
+ITEM-073,,Improvement,Major,Open,,,2.0
+ITEM-073,,Improvement,Major,Prod Ready,,,3.3
+ITEM-073,,Improvement,Major,QA Review,,,0.9
+ITEM-073,,Improvement,Major,UAT Review,,,4.9
+ITEM-074,,Improvement,Major,Beta Ready,,,0.1
+ITEM-074,,Improvement,Major,In Dev,,,2.2
+ITEM-074,,Improvement,Major,Open,,,5.8
+ITEM-074,,Improvement,Major,Prod Ready,,,2.0
+ITEM-074,,Improvement,Major,QA Review,,,2.9
+ITEM-074,,Improvement,Major,UAT READY,,,0.2
+ITEM-074,,Improvement,Major,UAT Review,,,0.9
+ITEM-075,,Improvement,Major,Open,,,0.1
+ITEM-075,,Improvement,Major,UAT Review,,,9.9
+ITEM-076,,Improvement,Major,Beta Ready,,,1.1
+ITEM-076,,Improvement,Major,In Dev,,,0.2
+ITEM-076,,Improvement,Major,Open,,,4.9
+ITEM-076,,Improvement,Major,Prod Ready,,,1.7
+ITEM-076,,Improvement,Major,QA Review,,,0.1
+ITEM-076,,Improvement,Major,UAT READY,,,0.8
+ITEM-076,,Improvement,Major,UAT Review,,,0.1
+ITEM-077,,Improvement,Major,Open,,,4.2
+ITEM-077,,Improvement,Major,UAT Review,,,0.1
+ITEM-078,,Improvement,Major,Beta Review,,,93.0
+ITEM-078,,Improvement,Major,Open,,,38.1
+ITEM-078,,Improvement,Major,UAT Review,,,18.8
+ITEM-079,,Improvement,Major,Beta Review,,,0.8
+ITEM-079,,Improvement,Major,Open,,,1.0
+ITEM-079,,Improvement,Major,Prod Ready,,,0.2
+ITEM-079,,Improvement,Major,UAT Review,,,0.1
+ITEM-080,,New Feature,Major,Beta Review,,,0.8
+ITEM-080,,New Feature,Major,In Dev,,,65.3
+ITEM-080,,New Feature,Major,Open,,,54.9
+ITEM-080,,New Feature,Major,Prod Ready,,,5.0
+ITEM-080,,New Feature,Major,QA Review,,,18.7
+ITEM-080,,New Feature,Major,UAT Review,,,3.1
+ITEM-081,,Story,Major,Open,,,99.1
+ITEM-081,,Story,Major,Prod Ready,,,41.9
+ITEM-081,,Story,Major,QA Review,,,7.0
+ITEM-082,,Improvement,Blocker,Open,,,2.1
+ITEM-082,,Improvement,Blocker,Prod Ready,,,0.8
+ITEM-083,,New Feature,Major,Beta Ready,,,6.9
+ITEM-083,,New Feature,Major,Beta Review,,,22.1
+ITEM-083,,New Feature,Major,Code Review,,,0.3
+ITEM-083,,New Feature,Major,In Dev,,,16.9
+ITEM-083,,New Feature,Major,Open,,,72.0
+ITEM-083,,New Feature,Major,Prod Ready,,,39.7
+ITEM-083,,New Feature,Major,QA Review,,,2.8
+ITEM-083,,New Feature,Major,UAT READY,,,4.1
+ITEM-083,,New Feature,Major,UAT Review,,,23.2
+ITEM-084,,New Feature,Major,Beta Ready,,,3.0
+ITEM-084,,New Feature,Major,Beta Review,,,29.1
+ITEM-084,,New Feature,Major,In Dev,,,19.0
+ITEM-084,,New Feature,Major,Open,,,72.1
+ITEM-084,,New Feature,Major,Prod Ready,,,34.8
+ITEM-084,,New Feature,Major,QA Review,,,9.1
+ITEM-084,,New Feature,Major,UAT READY,,,18.0
+ITEM-084,,New Feature,Major,UAT Review,,,2.9
+ITEM-085,,New Feature,Major,Beta Ready,,,3.0
+ITEM-085,,New Feature,Major,Beta Review,,,30.2
+ITEM-085,,New Feature,Major,In Dev,,,19.9
+ITEM-085,,New Feature,Major,Open,,,70.2
+ITEM-085,,New Feature,Major,Prod Ready,,,33.7
+ITEM-085,,New Feature,Major,QA Review,,,10.2
+ITEM-085,,New Feature,Major,UAT READY,,,2.7
+ITEM-085,,New Feature,Major,UAT Review,,,18.0
+ITEM-086,,New Feature,Major,Beta Ready,,,6.0
+ITEM-086,,New Feature,Major,Beta Review,,,36.9
+ITEM-086,,New Feature,Major,Code Review,,,0.3
+ITEM-086,,New Feature,Major,In Dev,,,10.9
+ITEM-086,,New Feature,Major,Open,,,78.0
+ITEM-086,,New Feature,Major,Prod Ready,,,24.9
+ITEM-086,,New Feature,Major,QA Review,,,7.0
+ITEM-086,,New Feature,Major,UAT READY,,,0.8
+ITEM-086,,New Feature,Major,UAT Review,,,23.1
+ITEM-087,,New Feature,Major,Beta Ready,,,2.7
+ITEM-087,,New Feature,Major,Beta Review,,,39.2
+ITEM-087,,New Feature,Major,In Dev,,,7.0
+ITEM-087,,New Feature,Major,Open,,,85.0
+ITEM-087,,New Feature,Major,Prod Ready,,,24.7
+ITEM-087,,New Feature,Major,QA Review,,,26.2
+ITEM-087,,New Feature,Major,UAT READY,,,0.7
+ITEM-087,,New Feature,Major,UAT Review,,,2.4
+ITEM-088,,New Feature,Major,Beta Ready,,,4.8
+ITEM-088,,New Feature,Major,Beta Review,,,2.0
+ITEM-088,,New Feature,Major,Open,,,96.0
+ITEM-088,,New Feature,Major,Prod Ready,,,32.9
+ITEM-088,,New Feature,Major,QA Review,,,10.9
+ITEM-088,,New Feature,Major,UAT READY,,,0.1
+ITEM-088,,New Feature,Major,UAT Review,,,41.2
+ITEM-089,,New Feature,Major,Beta Ready,,,3.1
+ITEM-089,,New Feature,Major,Beta Review,,,0.1
+ITEM-089,,New Feature,Major,In Dev,,,52.2
+ITEM-089,,New Feature,Major,Open,,,103.0
+ITEM-089,,New Feature,Major,Prod Ready,,,3.7
+ITEM-089,,New Feature,Major,QA Review,,,12.9
+ITEM-089,,New Feature,Major,UAT READY,,,0.1
+ITEM-089,,New Feature,Major,UAT Review,,,0.8
+ITEM-090,,Improvement,Major,Beta Ready,,,0.9
+ITEM-090,,Improvement,Major,Beta Review,,,0.1
+ITEM-090,,Improvement,Major,In Dev,,,6.2
+ITEM-090,,Improvement,Major,Open,,,145.0
+ITEM-090,,Improvement,Major,Prod Ready,,,1.1
+ITEM-090,,Improvement,Major,QA Review,,,14.0
+ITEM-090,,Improvement,Major,UAT READY,,,0.9
+ITEM-090,,Improvement,Major,UAT Review,,,0.1
+ITEM-091,,Improvement,Major,Beta Ready,,,0.8
+ITEM-091,,Improvement,Major,Beta Review,,,0.3
+ITEM-091,,Improvement,Major,Open,,,22.3
+ITEM-091,,Improvement,Major,QA Review,,,0.1
+ITEM-091,,Improvement,Major,UAT Review,,,0.7
+ITEM-092,,Improvement,Major,Beta Ready,,,0.3
+ITEM-092,,Improvement,Major,In Dev,,,1.8
+ITEM-092,,Improvement,Major,Open,,,34.2
+ITEM-092,,Improvement,Major,Prod Ready,,,3.7
+ITEM-092,,Improvement,Major,QA Review,,,5.1
+ITEM-092,,Improvement,Major,UAT READY,,,0.1
+ITEM-092,,Improvement,Major,UAT Review,,,0.9
+ITEM-093,,Improvement,Major,Beta Ready,,,3.8
+ITEM-093,,Improvement,Major,Beta Review,,,0.1
+ITEM-093,,Improvement,Major,In Dev,,,0.8
+ITEM-093,,Improvement,Major,Open,,,20.2
+ITEM-093,,Improvement,Major,Prod Ready,,,55.0
+ITEM-093,,Improvement,Major,QA Review,,,5.0
+ITEM-093,,Improvement,Major,UAT READY,,,0.1
+ITEM-093,,Improvement,Major,UAT Review,,,4.1
+ITEM-094,,Improvement,Major,Beta Review,,,2.9
+ITEM-094,,Improvement,Major,Open,,,0.2
+ITEM-094,,Improvement,Major,Prod Ready,,,1.1
+ITEM-094,,Improvement,Major,UAT Review,,,3.9
+ITEM-095,,Improvement,Major,Beta Ready,,,3.1
+ITEM-095,,Improvement,Major,Beta Review,,,0.1
+ITEM-095,,Improvement,Major,Open,,,5.9
+ITEM-095,,Improvement,Major,Prod Ready,,,3.0
+ITEM-095,,Improvement,Major,QA Review,,,0.1
+ITEM-095,,Improvement,Major,UAT READY,,,0.8
+ITEM-095,,Improvement,Major,UAT Review,,,2.9
+ITEM-096,,Improvement,Major,Beta Ready,,,6.7
+ITEM-096,,Improvement,Major,Beta Review,,,14.0
+ITEM-096,,Improvement,Major,Open,,,6.1
+ITEM-096,,Improvement,Major,Prod Ready,,,15.0
+ITEM-096,,Improvement,Major,QA Review,,,15.1
+ITEM-096,,Improvement,Major,UAT READY,,,0.8
+ITEM-096,,Improvement,Major,UAT Review,,,125.0
+ITEM-097,,Improvement,Major,Beta Ready,,,2.0
+ITEM-097,,Improvement,Major,Beta Review,,,4.3
+ITEM-097,,Improvement,Major,Open,,,6.0
+ITEM-097,,Improvement,Major,Prod Ready,,,28.7
+ITEM-097,,Improvement,Major,QA Review,,,15.2
+ITEM-097,,Improvement,Major,UAT READY,,,1.8
+ITEM-097,,Improvement,Major,UAT Review,,,123.8
+ITEM-098,,Improvement,Major,Beta Ready,,,10.1
+ITEM-098,,Improvement,Major,Beta Review,,,65.7
+ITEM-098,,Improvement,Major,In Dev,,,0.1
+ITEM-098,,Improvement,Major,Open,,,7.1
+ITEM-098,,Improvement,Major,Prod Ready,,,4.0
+ITEM-098,,Improvement,Major,QA Review,,,5.8
+ITEM-098,,Improvement,Major,UAT READY,,,14.2
+ITEM-098,,Improvement,Major,UAT Review,,,0.1
+ITEM-099,,Improvement,Major,Prod Ready,,,5.9
+ITEM-099,,Improvement,Major,QA Review,,,0.1
+ITEM-100,,New Feature,Major,Beta Ready,,,0.9
+ITEM-100,,New Feature,Major,Beta Review,,,1.0
+ITEM-100,,New Feature,Major,In Dev,,,11.0
+ITEM-100,,New Feature,Major,Open,,,76.9
+ITEM-100,,New Feature,Major,Prod Ready,,,0.1
+ITEM-100,,New Feature,Major,QA Review,,,4.1
+ITEM-100,,New Feature,Major,UAT READY,,,2.1
+ITEM-100,,New Feature,Major,UAT Review,,,5.0
+ITEM-101,,Improvement,Major,Beta Ready,,,1.0
+ITEM-101,,Improvement,Major,Beta Review,,,6.0
+ITEM-101,,Improvement,Major,In Dev,,,0.1
+ITEM-101,,Improvement,Major,Open,,,42.0
+ITEM-101,,Improvement,Major,Prod Ready,,,9.2
+ITEM-101,,Improvement,Major,QA Review,,,7.8
+ITEM-101,,Improvement,Major,UAT READY,,,0.2
+ITEM-101,,Improvement,Major,UAT Review,,,5.9
+ITEM-102,,Improvement,Major,Beta Ready,,,0.1
+ITEM-102,,Improvement,Major,Beta Review,,,5.8
+ITEM-102,,Improvement,Major,Open,,,18.3
+ITEM-102,,Improvement,Major,Prod Ready,,,2.1
+ITEM-102,,Improvement,Major,QA Review,,,1.8
+ITEM-102,,Improvement,Major,UAT READY,,,1.3
+ITEM-102,,Improvement,Major,UAT Review,,,12.9
+ITEM-103,,Improvement,Major,Beta Ready,,,0.1
+ITEM-103,,Improvement,Major,Beta Review,,,5.8
+ITEM-103,,Improvement,Major,In Dev,,,0.1
+ITEM-103,,Improvement,Major,Open,,,27.2
+ITEM-103,,Improvement,Major,Prod Ready,,,2.1
+ITEM-103,,Improvement,Major,QA Review,,,0.7
+ITEM-103,,Improvement,Major,UAT Review,,,5.2
+ITEM-104,,Improvement,Major,Beta Ready,,,0.1
+ITEM-104,,Improvement,Major,Beta Review,,,1.0
+ITEM-104,,Improvement,Major,Open,,,3.1
+ITEM-104,,Improvement,Major,Prod Ready,,,1.0
+ITEM-104,,Improvement,Major,QA Review,,,0.1
+ITEM-104,,Improvement,Major,UAT Review,,,14.7
+ITEM-105,,Improvement,Major,Beta Review,,,0.1
+ITEM-105,,Improvement,Major,In Dev,,,0.1
+ITEM-105,,Improvement,Major,Open,,,0.1
+ITEM-105,,Improvement,Major,QA Review,,,0.1
+ITEM-105,,Improvement,Major,UAT Review,,,1.8
+ITEM-106,,Improvement,Major,Beta Ready,,,0.1
+ITEM-106,,Improvement,Major,Beta Review,,,0.7
+ITEM-106,,Improvement,Major,In Dev,,,0.1
+ITEM-106,,Improvement,Major,Open,,,10.1
+ITEM-106,,Improvement,Major,Prod Ready,,,0.2
+ITEM-106,,Improvement,Major,QA Review,,,0.9
+ITEM-106,,Improvement,Major,UAT READY,,,0.1
+ITEM-106,,Improvement,Major,UAT Review,,,0.8
+ITEM-107,,New Feature,Major,Beta Ready,,,0.8
+ITEM-107,,New Feature,Major,Beta Review,,,1.2
+ITEM-107,,New Feature,Major,In Dev,,,5.6
+ITEM-107,,New Feature,Major,Open,,,4.1
+ITEM-107,,New Feature,Major,Prod Ready,,,1.0
+ITEM-107,,New Feature,Major,QA Review,,,1.3
+ITEM-107,,New Feature,Major,UAT READY,,,0.1
+ITEM-107,,New Feature,Major,UAT Review,,,5.9
+ITEM-108,,Improvement,Major,In Dev,,,0.1
+ITEM-108,,Improvement,Major,Prod Ready,,,0.1
+ITEM-109,,Improvement,Major,Open,,,0.8
+ITEM-109,,Improvement,Major,Prod Ready,,,0.2
+ITEM-109,,Improvement,Major,UAT Review,,,2.9
+ITEM-110,,Improvement,Critical,Beta Ready,,,0.2
+ITEM-110,,Improvement,Critical,Beta Review,,,0.9
+ITEM-110,,Improvement,Critical,Open,,,0.8
+ITEM-110,,Improvement,Critical,UAT Review,,,5.0
+ITEM-111,,Improvement,Major,Beta Ready,,,2.0
+ITEM-111,,Improvement,Major,Beta Review,,,4.9
+ITEM-111,,Improvement,Major,In Dev,,,3.0
+ITEM-111,,Improvement,Major,Open,,,0.1
+ITEM-111,,Improvement,Major,Prod Ready,,,1.8
+ITEM-111,,Improvement,Major,QA Review,,,2.8
+ITEM-111,,Improvement,Major,UAT READY,,,4.1
+ITEM-111,,Improvement,Major,UAT Review,,,2.0
+ITEM-112,,Improvement,Major,Beta Ready,,,6.0
+ITEM-112,,Improvement,Major,Beta Review,,,49.0
+ITEM-112,,Improvement,Major,Open,,,274.0
+ITEM-112,,Improvement,Major,Prod Ready,,,9.9
+ITEM-112,,Improvement,Major,QA Review,,,15.0
+ITEM-112,,Improvement,Major,UAT READY,,,1.0
+ITEM-112,,Improvement,Major,UAT Review,,,12.1
+ITEM-113,,Improvement,Major,Beta Ready,,,2.0
+ITEM-113,,Improvement,Major,Beta Review,,,10.7
+ITEM-113,,Improvement,Major,Open,,,2.1
+ITEM-113,,Improvement,Major,Prod Ready,,,9.9
+ITEM-113,,Improvement,Major,QA Review,,,0.9
+ITEM-113,,Improvement,Major,UAT READY,,,4.0
+ITEM-113,,Improvement,Major,UAT Review,,,2.2
+ITEM-114,,Improvement,Major,Beta Ready,,,0.1
+ITEM-114,,Improvement,Major,Beta Review,,,0.2
+ITEM-114,,Improvement,Major,Open,,,3.1
+ITEM-114,,Improvement,Major,Prod Ready,,,3.5
+ITEM-114,,Improvement,Major,QA Review,,,5.0
+ITEM-114,,Improvement,Major,UAT Review,,,1.1
+ITEM-115,,Improvement,Major,Beta Ready,,,0.1
+ITEM-115,,Improvement,Major,Beta Review,,,0.1
+ITEM-115,,Improvement,Major,In Dev,,,1.2
+ITEM-115,,Improvement,Major,Open,,,2.0
+ITEM-115,,Improvement,Major,Prod Ready,,,3.5
+ITEM-115,,Improvement,Major,QA Review,,,4.9
+ITEM-115,,Improvement,Major,UAT READY,,,0.1
+ITEM-115,,Improvement,Major,UAT Review,,,1.1
+ITEM-116,,Improvement,Major,Beta Ready,,,39.9
+ITEM-116,,Improvement,Major,Open,,,7.2
+ITEM-116,,Improvement,Major,Prod Ready,,,0.8
+ITEM-116,,Improvement,Major,QA Review,,,0.9
+ITEM-116,,Improvement,Major,UAT READY,,,0.1
+ITEM-116,,Improvement,Major,UAT Review,,,1.2
+ITEM-117,,Improvement,Major,Beta Review,,,0.2
+ITEM-117,,Improvement,Major,In Dev,,,1.2
+ITEM-117,,Improvement,Major,Open,,,2.0
+ITEM-117,,Improvement,Major,Prod Ready,,,3.5
+ITEM-117,,Improvement,Major,QA Review,,,4.8
+ITEM-117,,Improvement,Major,UAT READY,,,0.1
+ITEM-117,,Improvement,Major,UAT Review,,,1.2
+ITEM-118,,Improvement,Major,Beta Ready,,,0.1
+ITEM-118,,Improvement,Major,Beta Review,,,0.2
+ITEM-118,,Improvement,Major,Prod Ready,,,3.5
+ITEM-118,,Improvement,Major,QA Review,,,4.9
+ITEM-118,,Improvement,Major,UAT READY,,,0.1
+ITEM-118,,Improvement,Major,UAT Review,,,1.1
+ITEM-119,,Improvement,Major,Beta Ready,,,5.7
+ITEM-119,,Improvement,Major,Beta Review,,,14.3
+ITEM-119,,Improvement,Major,In Dev,,,4.0
+ITEM-119,,Improvement,Major,Open,,,3.1
+ITEM-119,,Improvement,Major,Prod Ready,,,8.7
+ITEM-119,,Improvement,Major,QA Review,,,14.9
+ITEM-119,,Improvement,Major,UAT READY,,,0.2
+ITEM-119,,Improvement,Major,UAT Review,,,8.0
+ITEM-120,,Improvement,Major,Beta Ready,,,0.1
+ITEM-120,,Improvement,Major,Beta Review,,,4.1
+ITEM-120,,Improvement,Major,In Dev,,,1.0
+ITEM-120,,Improvement,Major,Open,,,5.8
+ITEM-120,,Improvement,Major,Prod Ready,,,14.7
+ITEM-120,,Improvement,Major,QA Review,,,1.0
+ITEM-120,,Improvement,Major,UAT READY,,,0.1
+ITEM-120,,Improvement,Major,UAT Review,,,0.8
+ITEM-121,,Improvement,Major,Beta Ready,,,4.1
+ITEM-121,,Improvement,Major,Beta Review,,,16.1
+ITEM-121,,Improvement,Major,In Dev,,,20.7
+ITEM-121,,Improvement,Major,Open,,,41.2
+ITEM-121,,Improvement,Major,Prod Ready,,,6.7
+ITEM-121,,Improvement,Major,QA Review,,,16.0
+ITEM-121,,Improvement,Major,UAT READY,,,1.0
+ITEM-121,,Improvement,Major,UAT Review,,,8.0
+ITEM-122,,Improvement,Major,Beta Ready,,,5.1
+ITEM-122,,Improvement,Major,Beta Review,,,15.1
+ITEM-122,,Improvement,Major,In Dev,,,6.1
+ITEM-122,,Improvement,Major,Open,,,64.9
+ITEM-122,,Improvement,Major,Prod Ready,,,31.7
+ITEM-122,,Improvement,Major,QA Review,,,8.0
+ITEM-122,,Improvement,Major,UAT READY,,,3.9
+ITEM-122,,Improvement,Major,UAT Review,,,4.1
+ITEM-123,,Improvement,Major,Beta Ready,,,4.0
+ITEM-123,,Improvement,Major,Beta Review,,,16.2
+ITEM-123,,Improvement,Major,In Dev,,,21.6
+ITEM-123,,Improvement,Major,Open,,,49.4
+ITEM-123,,Improvement,Major,Prod Ready,,,31.7
+ITEM-123,,Improvement,Major,QA Review,,,6.0
+ITEM-123,,Improvement,Major,UAT Review,,,10.0
+ITEM-124,,Improvement,Major,Beta Review,,,1.8
+ITEM-124,,Improvement,Major,Code Review,,,0.6
+ITEM-124,,Improvement,Major,In Dev,,,12.3
+ITEM-124,,Improvement,Major,Open,,,3.9
+ITEM-124,,Improvement,Major,Prod Ready,,,3.3
+ITEM-124,,Improvement,Major,QA Review,,,7.2
+ITEM-124,,Improvement,Major,UAT READY,,,0.2
+ITEM-124,,Improvement,Major,UAT Review,,,0.9
+ITEM-125,,Improvement,Major,Beta Ready,,,0.1
+ITEM-125,,Improvement,Major,Beta Review,,,1.7
+ITEM-125,,Improvement,Major,Code Review,,,1.7
+ITEM-125,,Improvement,Major,In Dev,,,9.1
+ITEM-125,,Improvement,Major,Open,,,4.2
+ITEM-125,,Improvement,Major,Prod Ready,,,4.3
+ITEM-125,,Improvement,Major,QA Review,,,8.4
+ITEM-125,,Improvement,Major,UAT READY,,,0.1
+ITEM-125,,Improvement,Major,UAT Review,,,0.9
+ITEM-126,,Improvement,Major,Beta Ready,,,0.4
+ITEM-126,,Improvement,Major,Beta Review,,,1.8
+ITEM-126,,Improvement,Major,In Dev,,,12.9
+ITEM-126,,Improvement,Major,Open,,,3.1
+ITEM-126,,Improvement,Major,Prod Ready,,,4.1
+ITEM-126,,Improvement,Major,QA Review,,,8.2
+ITEM-126,,Improvement,Major,UAT READY,,,0.1
+ITEM-126,,Improvement,Major,UAT Review,,,0.6
+ITEM-127,,Improvement,Major,Beta Ready,,,0.1
+ITEM-127,,Improvement,Major,Beta Review,,,1.8
+ITEM-127,,Improvement,Major,In Dev,,,12.9
+ITEM-127,,Improvement,Major,Open,,,3.1
+ITEM-127,,Improvement,Major,Prod Ready,,,4.1
+ITEM-127,,Improvement,Major,QA Review,,,8.0
+ITEM-127,,Improvement,Major,UAT READY,,,0.3
+ITEM-127,,Improvement,Major,UAT Review,,,0.8
+ITEM-128,,Improvement,Major,Beta Ready,,,0.1
+ITEM-128,,Improvement,Major,Beta Review,,,1.7
+ITEM-128,,Improvement,Major,Code Review,,,1.5
+ITEM-128,,Improvement,Major,In Dev,,,9.3
+ITEM-128,,Improvement,Major,Open,,,3.9
+ITEM-128,,Improvement,Major,Prod Ready,,,4.2
+ITEM-128,,Improvement,Major,QA Review,,,8.1
+ITEM-128,,Improvement,Major,UAT READY,,,0.3
+ITEM-128,,Improvement,Major,UAT Review,,,0.8
+ITEM-129,,Improvement,Major,Beta Ready,,,0.1
+ITEM-129,,Improvement,Major,Beta Review,,,1.8
+ITEM-129,,Improvement,Major,In Dev,,,9.2
+ITEM-129,,Improvement,Major,Open,,,7.0
+ITEM-129,,Improvement,Major,Prod Ready,,,3.2
+ITEM-129,,Improvement,Major,QA Review,,,7.9
+ITEM-129,,Improvement,Major,UAT READY,,,0.2
+ITEM-129,,Improvement,Major,UAT Review,,,0.9
+ITEM-130,,Improvement,Major,Beta Review,,,1.9
+ITEM-130,,Improvement,Major,Code Review,,,0.6
+ITEM-130,,Improvement,Major,In Dev,,,9.2
+ITEM-130,,Improvement,Major,Open,,,7.0
+ITEM-130,,Improvement,Major,Prod Ready,,,3.2
+ITEM-130,,Improvement,Major,QA Review,,,7.2
+ITEM-130,,Improvement,Major,UAT READY,,,0.2
+ITEM-130,,Improvement,Major,UAT Review,,,1.0
+ITEM-131,,Improvement,Major,Beta Ready,,,6.3
+ITEM-131,,Improvement,Major,Beta Review,,,6.0
+ITEM-131,,Improvement,Major,In Dev,,,9.2
+ITEM-131,,Improvement,Major,Prod Ready,,,8.7
+ITEM-131,,Improvement,Major,QA Review,,,18.8
+ITEM-131,,Improvement,Major,UAT READY,,,1.0
+ITEM-131,,Improvement,Major,UAT Review,,,0.9
+ITEM-132,,Improvement,Major,Beta Review,,,3.8
+ITEM-132,,Improvement,Major,Open,,,44.1
+ITEM-132,,Improvement,Major,Prod Ready,,,6.9
+ITEM-132,,Improvement,Major,QA Review,,,52.0
+ITEM-132,,Improvement,Major,UAT READY,,,0.9
+ITEM-132,,Improvement,Major,UAT Review,,,6.2
+ITEM-133,,Improvement,Major,Open,,,4.1
+ITEM-133,,Improvement,Major,Prod Ready,,,1.9
+ITEM-133,,Improvement,Major,QA Review,,,18.0
+ITEM-133,,Improvement,Major,UAT READY,,,0.2
+ITEM-133,,Improvement,Major,UAT Review,,,3.9
+ITEM-134,,New Feature,Major,In Dev,,,23.8
+ITEM-134,,New Feature,Major,Open,,,0.1
+ITEM-135,,New Feature,Major,In Dev,,,24.0
+ITEM-136,,Improvement,Major,Beta Ready,,,2.9
+ITEM-136,,Improvement,Major,Beta Review,,,0.2
+ITEM-136,,Improvement,Major,Open,,,1.9
+ITEM-136,,Improvement,Major,Prod Ready,,,10.0
+ITEM-136,,Improvement,Major,QA Review,,,1.2
+ITEM-136,,Improvement,Major,UAT READY,,,0.2
+ITEM-136,,Improvement,Major,UAT Review,,,7.8
+ITEM-137,,Improvement,Major,Beta Ready,,,0.2
+ITEM-137,,Improvement,Major,Beta Review,,,6.8
+ITEM-137,,Improvement,Major,In Dev,,,0.2
+ITEM-137,,Improvement,Major,Open,,,3.0
+ITEM-137,,Improvement,Major,Prod Ready,,,2.2
+ITEM-137,,Improvement,Major,QA Review,,,4.8
+ITEM-137,,Improvement,Major,UAT READY,,,0.1
+ITEM-137,,Improvement,Major,UAT Review,,,6.9
+ITEM-138,,Improvement,Major,Open,,,14.2
+ITEM-138,,Improvement,Major,Prod Ready,,,0.1
+ITEM-139,,Improvement,Major,Beta Review,,,1.8
+ITEM-139,,Improvement,Major,In Dev,,,8.3
+ITEM-139,,Improvement,Major,Open,,,25.8
+ITEM-139,,Improvement,Major,Prod Ready,,,20.1
+ITEM-139,,Improvement,Major,QA Review,,,12.0
+ITEM-139,,Improvement,Major,UAT Review,,,6.6
+ITEM-140,,Improvement,Major,Beta Review,,,1.2
+ITEM-140,,Improvement,Major,In Dev,,,0.4
+ITEM-140,,Improvement,Major,Open,,,33.8
+ITEM-140,,Improvement,Major,Prod Ready,,,20.5
+ITEM-140,,Improvement,Major,QA Review,,,11.8
+ITEM-140,,Improvement,Major,UAT READY,,,0.8
+ITEM-140,,Improvement,Major,UAT Review,,,6.3
+ITEM-141,,Improvement,Major,Beta Ready,,,0.9
+ITEM-141,,Improvement,Major,Beta Review,,,5.1
+ITEM-141,,Improvement,Major,Open,,,34.8
+ITEM-141,,Improvement,Major,Prod Ready,,,20.7
+ITEM-141,,Improvement,Major,QA Review,,,11.4
+ITEM-141,,Improvement,Major,UAT READY,,,0.9
+ITEM-141,,Improvement,Major,UAT Review,,,1.0
+ITEM-142,,Improvement,Major,Beta Review,,,1.0
+ITEM-142,,Improvement,Major,In Dev,,,8.4
+ITEM-142,,Improvement,Major,Open,,,25.8
+ITEM-142,,Improvement,Major,Prod Ready,,,20.8
+ITEM-142,,Improvement,Major,QA Review,,,11.9
+ITEM-142,,Improvement,Major,UAT Review,,,6.9
+ITEM-143,,Improvement,Major,Beta Review,,,5.3
+ITEM-143,,Improvement,Major,In Dev,,,9.0
+ITEM-143,,Improvement,Major,Open,,,25.8
+ITEM-143,,Improvement,Major,Prod Ready,,,20.5
+ITEM-143,,Improvement,Major,QA Review,,,11.0
+ITEM-143,,Improvement,Major,UAT READY,,,0.3
+ITEM-143,,Improvement,Major,UAT Review,,,2.8
+ITEM-144,,Improvement,Major,Beta Ready,,,0.8
+ITEM-144,,Improvement,Major,Open,,,34.8
+ITEM-144,,Improvement,Major,Prod Ready,,,20.0
+ITEM-144,,Improvement,Major,QA Review,,,12.2
+ITEM-144,,Improvement,Major,UAT Review,,,6.9
+ITEM-145,,Improvement,Major,Beta Ready,,,4.8
+ITEM-145,,Improvement,Major,Beta Review,,,14.0
+ITEM-145,,Improvement,Major,In Dev,,,11.1
+ITEM-145,,Improvement,Major,Open,,,45.0
+ITEM-145,,Improvement,Major,Prod Ready,,,3.4
+ITEM-145,,Improvement,Major,QA Review,,,10.1
+ITEM-145,,Improvement,Major,UAT READY,,,0.1
+ITEM-145,,Improvement,Major,UAT Review,,,5.0
+ITEM-146,,Improvement,Major,In Dev,,,1.4
+ITEM-146,,Improvement,Major,Open,,,0.9
+ITEM-146,,Improvement,Major,Prod Ready,,,2.9
+ITEM-146,,Improvement,Major,QA Review,,,0.8
+ITEM-146,,Improvement,Major,UAT Review,,,1.9
+ITEM-147,,Improvement,Major,Beta Ready,,,0.2
+ITEM-147,,Improvement,Major,Beta Review,,,0.9
+ITEM-147,,Improvement,Major,In Dev,,,0.2
+ITEM-147,,Improvement,Major,Open,,,5.0
+ITEM-147,,Improvement,Major,Prod Ready,,,2.1
+ITEM-147,,Improvement,Major,QA Review,,,0.8
+ITEM-147,,Improvement,Major,UAT Review,,,5.0
+ITEM-148,,New Feature,Major,Beta Ready,,,0.4
+ITEM-148,,New Feature,Major,Beta Review,,,1.8
+ITEM-148,,New Feature,Major,In Dev,,,28.0
+ITEM-148,,New Feature,Major,Open,,,14.3
+ITEM-148,,New Feature,Major,Prod Ready,,,0.1
+ITEM-148,,New Feature,Major,QA Review,,,4.9
+ITEM-148,,New Feature,Major,UAT READY,,,0.1
+ITEM-148,,New Feature,Major,UAT Review,,,5.7
+ITEM-149,,Story,Major,Open,,,22.1
+ITEM-149,,Story,Major,Prod Ready,,,27.7
+ITEM-149,,Story,Major,QA Review,,,19.0
+ITEM-150,,Improvement,Major,Beta Review,,,26.9
+ITEM-150,,Improvement,Major,In Dev,,,0.1
+ITEM-150,,Improvement,Major,Open,,,0.8
+ITEM-150,,Improvement,Major,Prod Ready,,,15.0
+ITEM-151,,Improvement,Major,Beta Review,,,5.9
+ITEM-151,,Improvement,Major,In Dev,,,0.1
+ITEM-151,,Improvement,Major,Open,,,0.8
+ITEM-152,,Improvement,Major,Beta Review,,,30.9
+ITEM-152,,Improvement,Major,Open,,,43.9
+ITEM-152,,Improvement,Major,QA Review,,,1.3
+ITEM-152,,Improvement,Major,UAT READY,,,15.0
+ITEM-153,,Improvement,Major,Beta Review,,,0.8
+ITEM-153,,Improvement,Major,Open,,,0.1
+ITEM-153,,Improvement,Major,Prod Ready,,,1.1
+ITEM-153,,Improvement,Major,UAT Review,,,3.9
+ITEM-154,,Improvement,Major,Beta Review,,,0.1
+ITEM-154,,Improvement,Major,Open,,,3.0
+ITEM-154,,Improvement,Major,Prod Ready,,,0.2
+ITEM-155,,Improvement,Major,Beta Review,,,0.7
+ITEM-155,,Improvement,Major,In Dev,,,9.0
+ITEM-155,,Improvement,Major,Open,,,8.1
+ITEM-155,,Improvement,Major,Prod Ready,,,19.2
+ITEM-155,,Improvement,Major,QA Review,,,11.7
+ITEM-155,,Improvement,Major,UAT READY,,,0.2
+ITEM-155,,Improvement,Major,UAT Review,,,8.0
+ITEM-156,,Improvement,Major,Beta Ready,,,0.8
+ITEM-156,,Improvement,Major,In Dev,,,5.2
+ITEM-156,,Improvement,Major,Open,,,28.8
+ITEM-156,,Improvement,Major,Prod Ready,,,9.8
+ITEM-156,,Improvement,Major,QA Review,,,6.8
+ITEM-156,,Improvement,Major,UAT READY,,,1.2
+ITEM-156,,Improvement,Major,UAT Review,,,26.1
+ITEM-157,,Improvement,Major,Beta Ready,,,5.8
+ITEM-157,,Improvement,Major,Beta Review,,,22.1
+ITEM-157,,Improvement,Major,Open,,,10.1
+ITEM-157,,Improvement,Major,Prod Ready,,,7.8
+ITEM-157,,Improvement,Major,QA Review,,,34.1
+ITEM-157,,Improvement,Major,UAT READY,,,0.9
+ITEM-157,,Improvement,Major,UAT Review,,,6.2
+ITEM-158,,Improvement,Major,Beta Ready,,,0.1
+ITEM-158,,Improvement,Major,Beta Review,,,1.8
+ITEM-158,,Improvement,Major,In Dev,,,0.3
+ITEM-158,,Improvement,Major,Open,,,5.0
+ITEM-158,,Improvement,Major,UAT Review,,,0.9
+ITEM-159,,Story,Major,Open,,,52.9
+ITEM-159,,Story,Major,QA Review,,,7.9
+ITEM-160,,Story,Major,Open,,,52.9
+ITEM-160,,Story,Major,QA Review,,,7.9
+ITEM-161,,Improvement,Major,Beta Ready,,,8.9
+ITEM-161,,Improvement,Major,Beta Review,,,2.9
+ITEM-161,,Improvement,Major,In Dev,,,53.0
+ITEM-161,,Improvement,Major,Prod Ready,,,1.2
+ITEM-161,,Improvement,Major,QA Review,,,2.9
+ITEM-161,,Improvement,Major,UAT READY,,,1.2
+ITEM-161,,Improvement,Major,UAT Review,,,1.0
+ITEM-162,,Improvement,Major,Beta Ready,,,1.9
+ITEM-162,,Improvement,Major,Beta Review,,,0.1
+ITEM-162,,Improvement,Major,Prod Ready,,,19.9
+ITEM-162,,Improvement,Major,QA Review,,,11.1
+ITEM-162,,Improvement,Major,UAT READY,,,1.2
+ITEM-162,,Improvement,Major,UAT Review,,,5.8
+ITEM-163,,New Feature,Major,Beta Ready,,,12.9
+ITEM-163,,New Feature,Major,Open,,,11.8
+ITEM-163,,New Feature,Major,Prod Ready,,,16.9
+ITEM-163,,New Feature,Major,QA Review,,,41.2
+ITEM-163,,New Feature,Major,UAT READY,,,0.8
+ITEM-163,,New Feature,Major,UAT Review,,,0.1
+ITEM-164,,Improvement,Major,Beta Ready,,,2.0
+ITEM-164,,Improvement,Major,Beta Review,,,5.2
+ITEM-164,,Improvement,Major,In Dev,,,1.1
+ITEM-164,,Improvement,Major,Open,,,8.1
+ITEM-164,,Improvement,Major,Prod Ready,,,8.8
+ITEM-164,,Improvement,Major,QA Review,,,12.0
+ITEM-164,,Improvement,Major,UAT Review,,,0.8
+ITEM-165,,Improvement,Major,Beta Ready,,,0.1
+ITEM-165,,Improvement,Major,Beta Review,,,3.7
+ITEM-165,,Improvement,Major,In Dev,,,1.7
+ITEM-165,,Improvement,Major,Open,,,13.0
+ITEM-165,,Improvement,Major,Prod Ready,,,2.3
+ITEM-165,,Improvement,Major,QA Review,,,6.2
+ITEM-165,,Improvement,Major,UAT Review,,,1.0
+ITEM-166,,Improvement,Major,Open,,,0.9
+ITEM-166,,Improvement,Major,Prod Ready,,,3.9
+ITEM-167,,New Feature,Major,Open,,,0.9
+ITEM-167,,New Feature,Major,UAT Review,,,3.4
+ITEM-168,,Improvement,Major,Beta Ready,,,0.3
+ITEM-168,,Improvement,Major,Beta Review,,,0.7
+ITEM-168,,Improvement,Major,In Dev,,,2.8
+ITEM-168,,Improvement,Major,Open,,,3.0
+ITEM-168,,Improvement,Major,Prod Ready,,,6.0
+ITEM-168,,Improvement,Major,QA Review,,,1.3
+ITEM-168,,Improvement,Major,UAT Review,,,0.8
+ITEM-169,,Improvement,Major,Open,,,4.1
+ITEM-170,,New Feature,Major,Beta Ready,,,1.0
+ITEM-170,,New Feature,Major,Beta Review,,,0.1
+ITEM-170,,New Feature,Major,Open,,,32.3
+ITEM-170,,New Feature,Major,Prod Ready,,,2.0
+ITEM-170,,New Feature,Major,QA Review,,,0.9
+ITEM-170,,New Feature,Major,UAT Review,,,4.9
+ITEM-171,,New Feature,Major,Beta Review,,,1.0
+ITEM-171,,New Feature,Major,Open,,,34.4
+ITEM-171,,New Feature,Major,Prod Ready,,,1.2
+ITEM-171,,New Feature,Major,QA Review,,,3.7
+ITEM-171,,New Feature,Major,UAT READY,,,0.3
+ITEM-171,,New Feature,Major,UAT Review,,,0.7
+ITEM-172,,New Feature,Major,Open,,,26.9
+ITEM-172,,New Feature,Major,Prod Ready,,,0.2
+ITEM-173,,Improvement,Major,Open,,,1.7
+ITEM-173,,Improvement,Major,Prod Ready,,,0.1
+ITEM-173,,Improvement,Major,QA Review,,,0.1
+ITEM-174,,Story,Major,Beta Ready,,,0.1
+ITEM-174,,Story,Major,Beta Review,,,0.9
+ITEM-174,,Story,Major,Open,,,22.9
+ITEM-174,,Story,Major,Prod Ready,,,2.2
+ITEM-174,,Story,Major,QA Review,,,1.3
+ITEM-174,,Story,Major,UAT READY,,,0.7
+ITEM-174,,Story,Major,UAT Review,,,3.1
+ITEM-175,,Improvement,Major,In Dev,,,0.9
+ITEM-175,,Improvement,Major,Open,,,1.0
+ITEM-175,,Improvement,Major,Prod Ready,,,0.1
+ITEM-175,,Improvement,Major,QA Review,,,1.2
+ITEM-175,,Improvement,Major,UAT READY,,,0.1
+ITEM-175,,Improvement,Major,UAT Review,,,6.0
+ITEM-176,,Improvement,Major,Beta Ready,,,3.9
+ITEM-176,,Improvement,Major,Beta Review,,,1.7
+ITEM-176,,Improvement,Major,In Dev,,,3.1
+ITEM-176,,Improvement,Major,Open,,,9.8
+ITEM-176,,Improvement,Major,Prod Ready,,,2.1
+ITEM-176,,Improvement,Major,QA Review,,,0.1
+ITEM-176,,Improvement,Major,UAT READY,,,2.1
+ITEM-176,,Improvement,Major,UAT Review,,,0.9
+ITEM-177,,Story,Major,Beta Ready,,,0.1
+ITEM-177,,Story,Major,Beta Review,,,1.0
+ITEM-177,,Story,Major,Open,,,2.0
+ITEM-177,,Story,Major,Prod Ready,,,1.2
+ITEM-177,,Story,Major,UAT Review,,,3.7
+ITEM-178,,New Feature,Major,Beta Ready,,,0.1
+ITEM-178,,New Feature,Major,Beta Review,,,0.9
+ITEM-178,,New Feature,Major,In Dev,,,5.1
+ITEM-178,,New Feature,Major,Open,,,42.0
+ITEM-178,,New Feature,Major,Prod Ready,,,0.1
+ITEM-178,,New Feature,Major,QA Review,,,2.1
+ITEM-178,,New Feature,Major,UAT READY,,,1.0
+ITEM-178,,New Feature,Major,UAT Review,,,5.0
+ITEM-179,,Improvement,Major,Beta Ready,,,0.2
+ITEM-179,,Improvement,Major,In Dev,,,10.1
+ITEM-179,,Improvement,Major,Open,,,25.1
+ITEM-179,,Improvement,Major,Prod Ready,,,1.0
+ITEM-179,,Improvement,Major,QA Review,,,3.7
+ITEM-179,,Improvement,Major,UAT Review,,,2.0
+ITEM-180,,Improvement,Major,Beta Ready,,,0.9
+ITEM-180,,Improvement,Major,Beta Review,,,0.1
+ITEM-180,,Improvement,Major,In Dev,,,7.9
+ITEM-180,,Improvement,Major,Open,,,16.1
+ITEM-180,,Improvement,Major,Prod Ready,,,33.8
+ITEM-180,,Improvement,Major,QA Review,,,4.1
+ITEM-180,,Improvement,Major,UAT READY,,,0.2
+ITEM-180,,Improvement,Major,UAT Review,,,14.9
+ITEM-181,,Improvement,Major,In Dev,,,8.2
+ITEM-181,,Improvement,Major,Open,,,20.3
+ITEM-181,,Improvement,Major,QA Review,,,2.6
+ITEM-181,,Improvement,Major,UAT READY,,,0.1
+ITEM-181,,Improvement,Major,UAT Review,,,0.1
+ITEM-182,,Improvement,Major,Beta Ready,,,1.0
+ITEM-182,,Improvement,Major,Beta Review,,,0.8
+ITEM-182,,Improvement,Major,In Dev,,,5.2
+ITEM-182,,Improvement,Major,Open,,,1.0
+ITEM-182,,Improvement,Major,Prod Ready,,,0.1
+ITEM-182,,Improvement,Major,QA Review,,,6.2
+ITEM-183,,Improvement,Major,Beta Ready,,,0.2
+ITEM-183,,Improvement,Major,Beta Review,,,44.0
+ITEM-183,,Improvement,Major,In Dev,,,73.0
+ITEM-183,,Improvement,Major,Open,,,8.3
+ITEM-183,,Improvement,Major,Prod Ready,,,0.4
+ITEM-183,,Improvement,Major,QA Review,,,41.8
+ITEM-183,,Improvement,Major,UAT READY,,,2.9
+ITEM-183,,Improvement,Major,UAT Review,,,1.0
+ITEM-184,,Improvement,Major,In Dev,,,2.7
+ITEM-184,,Improvement,Major,Open,,,3.1
+ITEM-184,,Improvement,Major,QA Review,,,1.0
+ITEM-184,,Improvement,Major,UAT Review,,,3.3
+ITEM-185,,Improvement,Major,Beta Ready,,,0.2
+ITEM-185,,Improvement,Major,Beta Review,,,1.9
+ITEM-185,,Improvement,Major,In Dev,,,9.8
+ITEM-185,,Improvement,Major,Open,,,47.2
+ITEM-185,,Improvement,Major,QA Review,,,1.3
+ITEM-185,,Improvement,Major,UAT READY,,,2.9
+ITEM-185,,Improvement,Major,UAT Review,,,14.8
+ITEM-186,,Improvement,Major,Beta Ready,,,0.1
+ITEM-186,,Improvement,Major,Beta Review,,,4.8
+ITEM-186,,Improvement,Major,In Dev,,,1.0
+ITEM-186,,Improvement,Major,Open,,,6.9
+ITEM-186,,Improvement,Major,Prod Ready,,,10.3
+ITEM-186,,Improvement,Major,QA Review,,,4.8
+ITEM-186,,Improvement,Major,UAT READY,,,0.1
+ITEM-186,,Improvement,Major,UAT Review,,,0.1
+ITEM-187,,Improvement,Major,Beta Ready,,,0.8
+ITEM-187,,Improvement,Major,Beta Review,,,2.3
+ITEM-187,,Improvement,Major,Open,,,7.9
+ITEM-187,,Improvement,Major,Prod Ready,,,7.0
+ITEM-187,,Improvement,Major,QA Review,,,4.1
+ITEM-187,,Improvement,Major,UAT READY,,,2.0
+ITEM-187,,Improvement,Major,UAT Review,,,4.0
+ITEM-188,,Improvement,Major,Beta Ready,,,0.3
+ITEM-188,,Improvement,Major,Open,,,5.9
+ITEM-188,,Improvement,Major,Prod Ready,,,2.7
+ITEM-189,,Improvement,Major,Beta Review,,,16.1
+ITEM-189,,Improvement,Major,Open,,,2.9
+ITEM-189,,Improvement,Major,Prod Ready,,,0.1
+ITEM-189,,Improvement,Major,QA Review,,,0.1
+ITEM-189,,Improvement,Major,UAT Review,,,0.9
+ITEM-190,,Improvement,Major,Beta Ready,,,0.3
+ITEM-190,,Improvement,Major,Open,,,5.8
+ITEM-190,,Improvement,Major,Prod Ready,,,2.7
+ITEM-191,,Improvement,Major,Beta Ready,,,0.2
+ITEM-191,,Improvement,Major,Beta Review,,,4.0
+ITEM-191,,Improvement,Major,In Dev,,,14.3
+ITEM-191,,Improvement,Major,Open,,,16.9
+ITEM-191,,Improvement,Major,Prod Ready,,,3.1
+ITEM-191,,Improvement,Major,QA Review,,,4.9
+ITEM-191,,Improvement,Major,UAT Review,,,8.9
+ITEM-192,,Improvement,Major,Beta Ready,,,4.9
+ITEM-192,,Improvement,Major,Beta Review,,,7.0
+ITEM-192,,Improvement,Major,In Dev,,,3.2
+ITEM-192,,Improvement,Major,Open,,,2.1
+ITEM-192,,Improvement,Major,Prod Ready,,,1.0
+ITEM-192,,Improvement,Major,QA Review,,,10.6
+ITEM-192,,Improvement,Major,UAT Review,,,19.3
+ITEM-193,,Improvement,Major,Beta Ready,,,4.0
+ITEM-193,,Improvement,Major,Beta Review,,,7.0
+ITEM-193,,Improvement,Major,Open,,,6.1
+ITEM-193,,Improvement,Major,Prod Ready,,,6.8
+ITEM-193,,Improvement,Major,QA Review,,,9.0
+ITEM-193,,Improvement,Major,UAT READY,,,0.1
+ITEM-193,,Improvement,Major,UAT Review,,,20.9
+ITEM-194,,Improvement,Major,Beta Ready,,,18.8
+ITEM-194,,Improvement,Major,Beta Review,,,8.3
+ITEM-194,,Improvement,Major,In Dev,,,2.0
+ITEM-194,,Improvement,Major,Open,,,116.0
+ITEM-194,,Improvement,Major,Prod Ready,,,6.7
+ITEM-194,,Improvement,Major,QA Review,,,1.3
+ITEM-194,,Improvement,Major,UAT READY,,,0.7
+ITEM-194,,Improvement,Major,UAT Review,,,42.1
+ITEM-195,,Improvement,Major,Beta Ready,,,0.1
+ITEM-195,,Improvement,Major,Beta Review,,,1.0
+ITEM-195,,Improvement,Major,In Dev,,,15.9
+ITEM-195,,Improvement,Major,Open,,,31.9
+ITEM-195,,Improvement,Major,QA Review,,,1.2
+ITEM-196,,Improvement,Major,Beta Ready,,,2.9
+ITEM-196,,Improvement,Major,Beta Review,,,1.0
+ITEM-196,,Improvement,Major,In Dev,,,1.2
+ITEM-196,,Improvement,Major,Open,,,18.1
+ITEM-196,,Improvement,Major,Prod Ready,,,2.3
+ITEM-196,,Improvement,Major,QA Review,,,1.0
+ITEM-196,,Improvement,Major,UAT Review,,,0.8
+ITEM-197,,Improvement,Major,UAT Review,,,0.1
+ITEM-198,,Improvement,Major,Prod Ready,,,2.9
+ITEM-198,,Improvement,Major,UAT Review,,,0.1
+ITEM-199,,New Feature,Major,Beta Ready,,,0.1
+ITEM-199,,New Feature,Major,Beta Review,,,31.9
+ITEM-199,,New Feature,Major,In Dev,,,6.2
+ITEM-199,,New Feature,Major,Open,,,58.0
+ITEM-199,,New Feature,Major,Prod Ready,,,50.5
+ITEM-199,,New Feature,Major,QA Review,,,5.0
+ITEM-199,,New Feature,Major,UAT Review,,,3.8
+ITEM-200,,New Feature,Major,Beta Review,,,34.9
+ITEM-200,,New Feature,Major,In Dev,,,5.3
+ITEM-200,,New Feature,Major,Open,,,58.0
+ITEM-200,,New Feature,Major,Prod Ready,,,50.4
+ITEM-200,,New Feature,Major,QA Review,,,5.9
+ITEM-200,,New Feature,Major,UAT Review,,,1.0
+ITEM-201,,Improvement,Major,Beta Ready,,,0.3
+ITEM-201,,Improvement,Major,Beta Review,,,1.8
+ITEM-201,,Improvement,Major,In Dev,,,4.0
+ITEM-201,,Improvement,Major,Open,,,2.1
+ITEM-201,,Improvement,Major,Prod Ready,,,0.2
+ITEM-201,,Improvement,Major,QA Review,,,0.1
+ITEM-201,,Improvement,Major,UAT READY,,,1.1
+ITEM-201,,Improvement,Major,UAT Review,,,5.8
+ITEM-202,,Story,Major,Beta Review,,,37.9
+ITEM-202,,Story,Major,In Dev,,,9.4
+ITEM-202,,Story,Major,Open,,,5.0
+ITEM-202,,Story,Major,Prod Ready,,,68.3
+ITEM-202,,Story,Major,QA Review,,,21.5
+ITEM-202,,Story,Major,UAT Review,,,18.2
+ITEM-203,,Story,Major,Beta Ready,,,0.3
+ITEM-203,,Story,Major,Beta Review,,,165.5
+ITEM-203,,Story,Major,In Dev,,,13.2
+ITEM-203,,Story,Major,Open,,,12.9
+ITEM-203,,Story,Major,QA Review,,,20.9
+ITEM-203,,Story,Major,UAT Review,,,46.0
+ITEM-204,,Story,Major,In Dev,,,246.0
+ITEM-204,,Story,Major,Open,,,26.9
+ITEM-205,,Story,Major,Beta Ready,,,6.0
+ITEM-205,,Story,Major,Beta Review,,,10.8
+ITEM-205,,Story,Major,In Dev,,,16.2
+ITEM-205,,Story,Major,Open,,,249.8
+ITEM-205,,Story,Major,Prod Ready,,,10.0
+ITEM-205,,Story,Major,QA Review,,,15.1
+ITEM-205,,Story,Major,UAT READY,,,0.7
+ITEM-205,,Story,Major,UAT Review,,,0.2
+ITEM-206,,Story,Major,In Dev,,,235.9
+ITEM-206,,Story,Major,Open,,,37.0
+ITEM-207,,Improvement,Major,Beta Ready,,,2.2
+ITEM-207,,Improvement,Major,Beta Review,,,3.7
+ITEM-207,,Improvement,Major,In Dev,,,20.3
+ITEM-207,,Improvement,Major,Open,,,69.1
+ITEM-207,,Improvement,Major,Prod Ready,,,7.3
+ITEM-207,,Improvement,Major,QA Review,,,6.0
+ITEM-207,,Improvement,Major,UAT READY,,,0.7
+ITEM-207,,Improvement,Major,UAT Review,,,17.0
+ITEM-208,,Improvement,Major,Open,,,6.1
+ITEM-208,,Improvement,Major,Prod Ready,,,0.1
+ITEM-209,,Improvement,Major,Beta Ready,,,0.1
+ITEM-209,,Improvement,Major,Beta Review,,,1.1
+ITEM-209,,Improvement,Major,In Dev,,,1.1
+ITEM-209,,Improvement,Major,Open,,,28.1
+ITEM-209,,Improvement,Major,Prod Ready,,,9.8
+ITEM-209,,Improvement,Major,QA Review,,,6.1
+ITEM-209,,Improvement,Major,UAT READY,,,7.9
+ITEM-209,,Improvement,Major,UAT Review,,,24.7
+ITEM-210,,Improvement,Major,Open,,,0.7
+ITEM-210,,Improvement,Major,Prod Ready,,,1.0
+ITEM-210,,Improvement,Major,UAT Review,,,4.2
+ITEM-211,,Improvement,Major,Beta Ready,,,0.1
+ITEM-211,,Improvement,Major,Beta Review,,,0.8
+ITEM-211,,Improvement,Major,Open,,,2.9
+ITEM-211,,Improvement,Major,Prod Ready,,,2.2
+ITEM-211,,Improvement,Major,QA Review,,,0.9
+ITEM-211,,Improvement,Major,UAT READY,,,0.1
+ITEM-212,,Improvement,Major,Beta Ready,,,0.2
+ITEM-212,,Improvement,Major,Open,,,4.8
+ITEM-212,,Improvement,Major,Prod Ready,,,17.8
+ITEM-212,,Improvement,Major,QA Review,,,0.2
+ITEM-212,,Improvement,Major,UAT Review,,,1.7
+ITEM-213,,Improvement,Major,Open,,,4.1
+ITEM-213,,Improvement,Major,Prod Ready,,,6.0
+ITEM-213,,Improvement,Major,UAT READY,,,0.8
+ITEM-213,,Improvement,Major,UAT Review,,,2.1
+ITEM-214,,Improvement,Major,Open,,,1.2
+ITEM-214,,Improvement,Major,Prod Ready,,,62.9
+ITEM-215,,Improvement,Major,Prod Ready,,,0.2
+ITEM-216,,Story,Major,Prod Ready,,,0.3
+ITEM-216,,Story,Major,QA Review,,,0.1
+ITEM-216,,Story,Major,UAT Review,,,0.7
+ITEM-217,,Story,Major,Beta Ready,,,0.1
+ITEM-217,,Story,Major,Beta Review,,,2.1
+ITEM-217,,Story,Major,In Dev,,,7.0
+ITEM-217,,Story,Major,Open,,,3.9
+ITEM-217,,Story,Major,Prod Ready,,,0.1
+ITEM-217,,Story,Major,QA Review,,,0.2
+ITEM-217,,Story,Major,UAT READY,,,0.1
+ITEM-217,,Story,Major,UAT Review,,,4.6
+ITEM-218,,Story,Major,Open,,,1.0
+ITEM-218,,Story,Major,Prod Ready,,,0.1
+ITEM-219,,Improvement,Major,Beta Ready,,,0.1
+ITEM-219,,Improvement,Major,Beta Review,,,6.8
+ITEM-219,,Improvement,Major,In Dev,,,1.8
+ITEM-219,,Improvement,Major,Prod Ready,,,0.2
+ITEM-220,,Story,Major,Beta Ready,,,0.1
+ITEM-220,,Story,Major,In Dev,,,0.1
+ITEM-220,,Story,Major,Open,,,0.9
+ITEM-220,,Story,Major,Prod Ready,,,2.0
+ITEM-220,,Story,Major,QA Review,,,0.1
+ITEM-220,,Story,Major,UAT READY,,,2.9
+ITEM-220,,Story,Major,UAT Review,,,0.8
+ITEM-221,,Story,Major,Beta Ready,,,1.9
+ITEM-221,,Story,Major,Beta Review,,,1.1
+ITEM-221,,Story,Major,In Dev,,,8.7
+ITEM-221,,Story,Major,Open,,,11.3
+ITEM-221,,Story,Major,Prod Ready,,,0.5
+ITEM-221,,Story,Major,QA Review,,,1.2
+ITEM-221,,Story,Major,UAT READY,,,0.1
+ITEM-221,,Story,Major,UAT Review,,,4.0
+ITEM-222,,Story,Major,Beta Ready,,,0.1
+ITEM-222,,Story,Major,Beta Review,,,0.2
+ITEM-222,,Story,Major,In Dev,,,1.9
+ITEM-222,,Story,Major,Open,,,7.2
+ITEM-222,,Story,Major,Prod Ready,,,0.1
+ITEM-222,,Story,Major,QA Review,,,1.1
+ITEM-222,,Story,Major,UAT Review,,,5.7
+ITEM-223,,Improvement,Major,Beta Ready,,,21.2
+ITEM-223,,Improvement,Major,Beta Review,,,1.0
+ITEM-223,,Improvement,Major,In Dev,,,302.2
+ITEM-223,,Improvement,Major,Open,,,0.9
+ITEM-223,,Improvement,Major,Prod Ready,,,10.8
+ITEM-223,,Improvement,Major,QA Review,,,10.0
+ITEM-223,,Improvement,Major,UAT Review,,,9.8
+ITEM-224,,Improvement,Major,Beta Ready,,,0.1
+ITEM-224,,Improvement,Major,Beta Review,,,14.1
+ITEM-224,,Improvement,Major,In Dev,,,30.8
+ITEM-224,,Improvement,Major,Open,,,1.2
+ITEM-224,,Improvement,Major,Prod Ready,,,7.0
+ITEM-224,,Improvement,Major,QA Review,,,24.3
+ITEM-224,,Improvement,Major,UAT READY,,,0.1
+ITEM-224,,Improvement,Major,UAT Review,,,17.6
+ITEM-225,,Story,Major,Beta Ready,,,0.7
+ITEM-225,,Story,Major,Open,,,9.0
+ITEM-225,,Story,Major,Prod Ready,,,0.3
+ITEM-225,,Story,Major,UAT READY,,,0.2
+ITEM-225,,Story,Major,UAT Review,,,0.1
+ITEM-226,,Story,Major,In Dev,,,1.7
+ITEM-226,,Story,Major,Open,,,9.0
+ITEM-226,,Story,Major,Prod Ready,,,67.7
+ITEM-226,,Story,Major,QA Review,,,20.3
+ITEM-227,,Story,Major,Open,,,2.0
+ITEM-227,,Story,Major,Prod Ready,,,0.8
+ITEM-227,,Story,Major,QA Review,,,0.1
+ITEM-228,,Improvement,Major,Beta Ready,,,3.1
+ITEM-228,,Improvement,Major,Beta Review,,,0.1
+ITEM-228,,Improvement,Major,In Dev,,,0.3
+ITEM-228,,Improvement,Major,Open,,,2.9
+ITEM-228,,Improvement,Major,Prod Ready,,,3.0
+ITEM-228,,Improvement,Major,QA Review,,,4.1
+ITEM-228,,Improvement,Major,UAT READY,,,3.6
+ITEM-228,,Improvement,Major,UAT Review,,,3.1
+ITEM-229,,Story,Major,Open,,,3.3
+ITEM-229,,Story,Major,Prod Ready,,,3.1
+ITEM-229,,Story,Major,QA Review,,,0.1
+ITEM-229,,Story,Major,UAT READY,,,2.7
+ITEM-229,,Story,Major,UAT Review,,,0.1
+ITEM-230,,Story,Major,Beta Review,,,2.0
+ITEM-230,,Story,Major,Open,,,0.2
+ITEM-230,,Story,Major,Prod Ready,,,7.1
+ITEM-231,,Story,Major,Open,,,0.2
+ITEM-231,,Story,Major,Prod Ready,,,0.1
+ITEM-232,,Story,Major,Beta Ready,,,0.1
+ITEM-232,,Story,Major,Beta Review,,,1.7
+ITEM-232,,Story,Major,Open,,,0.2
+ITEM-232,,Story,Major,Prod Ready,,,1.3
+ITEM-232,,Story,Major,QA Review,,,2.9
+ITEM-232,,Story,Major,UAT Review,,,0.1
+ITEM-233,,Improvement,Major,Beta Ready,,,1.2
+ITEM-233,,Improvement,Major,Beta Review,,,6.7
+ITEM-233,,Improvement,Major,In Dev,,,16.3
+ITEM-233,,Improvement,Major,Open,,,76.9
+ITEM-233,,Improvement,Major,Prod Ready,,,2.9
+ITEM-233,,Improvement,Major,QA Review,,,5.9
+ITEM-233,,Improvement,Major,UAT READY,,,0.1
+ITEM-233,,Improvement,Major,UAT Review,,,3.8
+ITEM-234,,Improvement,Major,Beta Ready,,,6.0
+ITEM-234,,Improvement,Major,Beta Review,,,0.1
+ITEM-234,,Improvement,Major,In Dev,,,0.2
+ITEM-234,,Improvement,Major,Open,,,18.9
+ITEM-234,,Improvement,Major,Prod Ready,,,3.7
+ITEM-234,,Improvement,Major,QA Review,,,1.0
+ITEM-234,,Improvement,Major,UAT READY,,,0.1
+ITEM-234,,Improvement,Major,UAT Review,,,98.0
+ITEM-235,,Improvement,Major,Beta Review,,,5.2
+ITEM-235,,Improvement,Major,In Dev,,,0.1
+ITEM-235,,Improvement,Major,Open,,,0.1
+ITEM-235,,Improvement,Major,Prod Ready,,,2.2
+ITEM-235,,Improvement,Major,QA Review,,,0.7
+ITEM-235,,Improvement,Major,UAT Review,,,1.1
+ITEM-236,,Story,Major,Beta Review,,,7.9
+ITEM-236,,Story,Major,In Dev,,,0.1
+ITEM-236,,Story,Major,Open,,,0.7
+ITEM-236,,Story,Major,Prod Ready,,,0.3
+ITEM-236,,Story,Major,UAT Review,,,0.1
+ITEM-237,,New Feature,Major,In Dev,,,1.0
+ITEM-237,,New Feature,Major,Open,,,172.7
+ITEM-238,,New Feature,Major,Beta Review,,,1.1
+ITEM-238,,New Feature,Major,In Dev,,,61.9
+ITEM-238,,New Feature,Major,Open,,,68.1
+ITEM-238,,New Feature,Major,Prod Ready,,,2.0
+ITEM-238,,New Feature,Major,QA Review,,,13.1
+ITEM-239,,Improvement,Major,Beta Review,,,2.8
+ITEM-239,,Improvement,Major,Open,,,0.1
+ITEM-239,,Improvement,Major,Prod Ready,,,50.2
+ITEM-239,,Improvement,Major,QA Review,,,3.0
+ITEM-239,,Improvement,Major,UAT READY,,,0.1
+ITEM-239,,Improvement,Major,UAT Review,,,0.9
+ITEM-240,,Improvement,Major,Beta Ready,,,0.1
+ITEM-240,,Improvement,Major,Beta Review,,,0.1
+ITEM-240,,Improvement,Major,Open,,,0.1
+ITEM-240,,Improvement,Major,Prod Ready,,,55.9
+ITEM-240,,Improvement,Major,QA Review,,,3.0
+ITEM-240,,Improvement,Major,UAT Review,,,3.8
+ITEM-241,,Improvement,Major,Beta Ready,,,0.7
+ITEM-241,,Improvement,Major,Beta Review,,,1.1
+ITEM-241,,Improvement,Major,Open,,,2.1
+ITEM-241,,Improvement,Major,Prod Ready,,,35.4
+ITEM-241,,Improvement,Major,QA Review,,,0.8
+ITEM-241,,Improvement,Major,UAT Review,,,11.2
+ITEM-242,,Improvement,Major,Beta Ready,,,0.1
+ITEM-242,,Improvement,Major,Beta Review,,,4.7
+ITEM-242,,Improvement,Major,In Dev,,,1.9
+ITEM-242,,Improvement,Major,Open,,,1.0
+ITEM-242,,Improvement,Major,Prod Ready,,,35.4
+ITEM-242,,Improvement,Major,QA Review,,,0.2
+ITEM-242,,Improvement,Major,UAT READY,,,0.2
+ITEM-242,,Improvement,Major,UAT Review,,,7.8
+ITEM-243,,Improvement,Major,Beta Ready,,,4.7
+ITEM-243,,Improvement,Major,Beta Review,,,6.3
+ITEM-243,,Improvement,Major,In Dev,,,28.3
+ITEM-243,,Improvement,Major,Open,,,49.1
+ITEM-243,,Improvement,Major,Prod Ready,,,0.4
+ITEM-243,,Improvement,Major,QA Review,,,1.0
+ITEM-243,,Improvement,Major,UAT Review,,,64.0
+ITEM-244,,Improvement,Major,Beta Ready,,,1.9
+ITEM-244,,Improvement,Major,In Dev,,,3.0
+ITEM-244,,Improvement,Major,Open,,,3.0
+ITEM-245,,Story,Major,Open,,,1.1
+ITEM-245,,Story,Major,Prod Ready,,,0.1
+ITEM-246,,Improvement,Major,Beta Review,,,1.7
+ITEM-246,,Improvement,Major,Open,,,6.1
+ITEM-246,,Improvement,Major,Prod Ready,,,0.2
+ITEM-246,,Improvement,Major,UAT Review,,,0.1
+ITEM-247,,Improvement,Major,Beta Ready,,,4.9
+ITEM-247,,Improvement,Major,Beta Review,,,6.2
+ITEM-247,,Improvement,Major,Open,,,1.0
+ITEM-247,,Improvement,Major,UAT Review,,,4.8
+ITEM-248,,Improvement,Major,Beta Ready,,,0.1
+ITEM-248,,Improvement,Major,Open,,,2.8
+ITEM-248,,Improvement,Major,Prod Ready,,,2.0
+ITEM-248,,Improvement,Major,QA Review,,,3.0
+ITEM-248,,Improvement,Major,UAT Review,,,0.1
+ITEM-249,,Improvement,Major,Beta Ready,,,0.9
+ITEM-249,,Improvement,Major,Beta Review,,,0.3
+ITEM-249,,Improvement,Major,In Dev,,,113.3
+ITEM-249,,Improvement,Major,Open,,,6.7
+ITEM-249,,Improvement,Major,Prod Ready,,,0.7
+ITEM-249,,Improvement,Major,QA Review,,,0.2
+ITEM-249,,Improvement,Major,UAT Review,,,1.5
+ITEM-250,,Improvement,Major,Beta Ready,,,0.9
+ITEM-250,,Improvement,Major,Beta Review,,,0.3
+ITEM-250,,Improvement,Major,In Dev,,,106.6
+ITEM-250,,Improvement,Major,Open,,,7.1
+ITEM-250,,Improvement,Major,Prod Ready,,,5.0
+ITEM-250,,Improvement,Major,QA Review,,,7.3
+ITEM-250,,Improvement,Major,UAT Review,,,0.9
+ITEM-251,,Improvement,Major,Beta Ready,,,0.9
+ITEM-251,,Improvement,Major,Beta Review,,,0.3
+ITEM-251,,Improvement,Major,In Dev,,,103.0
+ITEM-251,,Improvement,Major,Open,,,14.7
+ITEM-251,,Improvement,Major,Prod Ready,,,0.1
+ITEM-251,,Improvement,Major,QA Review,,,3.1
+ITEM-251,,Improvement,Major,UAT Review,,,0.9
+ITEM-252,,Incident,Major,Beta Ready,,,6.9
+ITEM-252,,Incident,Major,Beta Review,,,7.1
+ITEM-252,,Incident,Major,In Dev,,,5.0
+ITEM-252,,Incident,Major,Open,,,3.0
+ITEM-252,,Incident,Major,Prod Ready,,,1.1
+ITEM-252,,Incident,Major,QA Review,,,8.0
+ITEM-252,,Incident,Major,UAT READY,,,0.1
+ITEM-252,,Incident,Major,UAT Review,,,21.1
+ITEM-253,,Improvement,Major,Beta Ready,,,0.1
+ITEM-253,,Improvement,Major,Beta Review,,,0.8
+ITEM-253,,Improvement,Major,Open,,,5.0
+ITEM-253,,Improvement,Major,Prod Ready,,,0.2
+ITEM-253,,Improvement,Major,UAT Review,,,0.9
+ITEM-254,,Improvement,Major,Beta Ready,,,0.4
+ITEM-254,,Improvement,Major,Beta Review,,,5.7
+ITEM-254,,Improvement,Major,In Dev,,,1.9
+ITEM-254,,Improvement,Major,Open,,,7.3
+ITEM-254,,Improvement,Major,Prod Ready,,,3.3
+ITEM-254,,Improvement,Major,QA Review,,,4.0
+ITEM-254,,Improvement,Major,UAT READY,,,0.1
+ITEM-254,,Improvement,Major,UAT Review,,,0.6
+ITEM-255,,Improvement,Major,Beta Ready,,,14.0
+ITEM-255,,Improvement,Major,Beta Review,,,4.1
+ITEM-255,,Improvement,Major,Open,,,6.1
+ITEM-255,,Improvement,Major,Prod Ready,,,3.6
+ITEM-255,,Improvement,Major,QA Review,,,2.9
+ITEM-255,,Improvement,Major,UAT READY,,,0.2
+ITEM-255,,Improvement,Major,UAT Review,,,6.0
+ITEM-256,,Improvement,Major,Beta Ready,,,5.0
+ITEM-256,,Improvement,Major,Beta Review,,,6.0
+ITEM-256,,Improvement,Major,In Dev,,,5.2
+ITEM-256,,Improvement,Major,Open,,,6.9
+ITEM-256,,Improvement,Major,Prod Ready,,,2.8
+ITEM-256,,Improvement,Major,QA Review,,,10.0
+ITEM-256,,Improvement,Major,UAT READY,,,0.8
+ITEM-256,,Improvement,Major,UAT Review,,,0.1
+ITEM-257,,Improvement,Major,Beta Ready,,,1.7
+ITEM-257,,Improvement,Major,Beta Review,,,1.3
+ITEM-257,,Improvement,Major,In Dev,,,1.9
+ITEM-257,,Improvement,Major,Open,,,4.9
+ITEM-257,,Improvement,Major,Prod Ready,,,8.8
+ITEM-257,,Improvement,Major,QA Review,,,4.2
+ITEM-257,,Improvement,Major,UAT READY,,,1.0
+ITEM-257,,Improvement,Major,UAT Review,,,0.1
+ITEM-258,,Improvement,Major,Beta Review,,,0.1
+ITEM-258,,Improvement,Major,Open,,,3.0
+ITEM-259,,Improvement,Critical,Beta Ready,,,0.1
+ITEM-259,,Improvement,Critical,Beta Review,,,1.9
+ITEM-259,,Improvement,Critical,Open,,,0.1
+ITEM-259,,Improvement,Critical,Prod Ready,,,0.2
+ITEM-259,,Improvement,Critical,QA Review,,,0.2
+ITEM-259,,Improvement,Critical,UAT Review,,,40.6
+ITEM-260,,Improvement,Critical,Open,,,1.0
+ITEM-260,,Improvement,Critical,Prod Ready,,,2.3
+ITEM-260,,Improvement,Critical,QA Review,,,4.0
+ITEM-260,,Improvement,Critical,UAT READY,,,0.1
+ITEM-260,,Improvement,Critical,UAT Review,,,35.9
+ITEM-261,,Improvement,Critical,Beta Ready,,,0.1
+ITEM-261,,Improvement,Critical,In Dev,,,1.0
+ITEM-261,,Improvement,Critical,Open,,,0.9
+ITEM-261,,Improvement,Critical,Prod Ready,,,6.6
+ITEM-261,,Improvement,Critical,QA Review,,,0.1
+ITEM-261,,Improvement,Critical,UAT READY,,,0.1
+ITEM-262,,Improvement,Critical,Beta Ready,,,0.8
+ITEM-262,,Improvement,Critical,Beta Review,,,7.1
+ITEM-262,,Improvement,Critical,Open,,,12.9
+ITEM-262,,Improvement,Critical,Prod Ready,,,0.1
+ITEM-262,,Improvement,Critical,QA Review,,,3.4
+ITEM-262,,Improvement,Critical,UAT READY,,,4.6
+ITEM-262,,Improvement,Critical,UAT Review,,,14.3
+ITEM-263,,Story,Major,Beta Ready,,,2.9
+ITEM-263,,Story,Major,Beta Review,,,9.0
+ITEM-263,,Story,Major,In Dev,,,3.0
+ITEM-263,,Story,Major,Open,,,5.1
+ITEM-263,,Story,Major,Prod Ready,,,1.2
+ITEM-263,,Story,Major,QA Review,,,4.8
+ITEM-263,,Story,Major,UAT READY,,,0.1
+ITEM-263,,Story,Major,UAT Review,,,16.9
+ITEM-264,,Story,Major,Beta Ready,,,53.9
+ITEM-264,,Story,Major,Beta Review,,,1.0
+ITEM-264,,Story,Major,In Dev,,,3.1
+ITEM-264,,Story,Major,Open,,,25.0
+ITEM-264,,Story,Major,Prod Ready,,,4.5
+ITEM-264,,Story,Major,QA Review,,,0.7
+ITEM-264,,Story,Major,UAT READY,,,7.0
+ITEM-264,,Story,Major,UAT Review,,,24.1
+ITEM-265,,Improvement,Major,Beta Ready,,,1.0
+ITEM-265,,Improvement,Major,Beta Review,,,2.1
+ITEM-265,,Improvement,Major,Open,,,13.1
+ITEM-265,,Improvement,Major,Prod Ready,,,5.8
+ITEM-265,,Improvement,Major,QA Review,,,2.1
+ITEM-265,,Improvement,Major,UAT Review,,,5.9
+ITEM-266,,Story,Major,Beta Ready,,,3.9
+ITEM-266,,Story,Major,Open,,,1.9
+ITEM-266,,Story,Major,Prod Ready,,,4.3
+ITEM-266,,Story,Major,UAT Review,,,0.1
+ITEM-267,,Improvement,Major,Beta Ready,,,1.1
+ITEM-267,,Improvement,Major,Beta Review,,,1.7
+ITEM-267,,Improvement,Major,Open,,,2.7
+ITEM-267,,Improvement,Major,Prod Ready,,,1.3
+ITEM-267,,Improvement,Major,UAT Review,,,4.2
+ITEM-268,,Improvement,Major,Beta Ready,,,0.1
+ITEM-268,,Improvement,Major,Beta Review,,,0.9
+ITEM-268,,Improvement,Major,In Dev,,,5.0
+ITEM-268,,Improvement,Major,Open,,,7.9
+ITEM-268,,Improvement,Major,Prod Ready,,,0.1
+ITEM-268,,Improvement,Major,QA Review,,,1.0
+ITEM-268,,Improvement,Major,UAT Review,,,1.0
+ITEM-269,,Improvement,Major,Beta Ready,,,3.2
+ITEM-269,,Improvement,Major,Beta Review,,,18.9
+ITEM-269,,Improvement,Major,In Dev,,,0.9
+ITEM-269,,Improvement,Major,Open,,,106.2
+ITEM-269,,Improvement,Major,Prod Ready,,,2.1
+ITEM-269,,Improvement,Major,QA Review,,,26.1
+ITEM-269,,Improvement,Major,UAT READY,,,1.0
+ITEM-269,,Improvement,Major,UAT Review,,,25.0
+ITEM-270,,Improvement,Major,Beta Ready,,,0.1
+ITEM-270,,Improvement,Major,Beta Review,,,3.9
+ITEM-270,,Improvement,Major,Open,,,0.7
+ITEM-270,,Improvement,Major,Prod Ready,,,0.2
+ITEM-271,,Story,Major,Beta Ready,,,4.7
+ITEM-271,,Story,Major,Beta Review,,,6.2
+ITEM-271,,Story,Major,In Dev,,,31.2
+ITEM-271,,Story,Major,Open,,,9.9
+ITEM-271,,Story,Major,Prod Ready,,,0.4
+ITEM-271,,Story,Major,QA Review,,,3.8
+ITEM-271,,Story,Major,UAT READY,,,24.3
+ITEM-271,,Story,Major,UAT Review,,,16.9
+ITEM-272,,Improvement,Major,Beta Ready,,,2.6
+ITEM-272,,Improvement,Major,In Dev,,,46.9
+ITEM-272,,Improvement,Major,Open,,,0.9
+ITEM-272,,Improvement,Major,Prod Ready,,,15.2
+ITEM-272,,Improvement,Major,QA Review,,,28.3
+ITEM-272,,Improvement,Major,UAT Review,,,0.1
+ITEM-273,,Story,Major,Open,,,12.8
+ITEM-274,,Improvement,Major,Beta Ready,,,0.7
+ITEM-274,,Improvement,Major,Beta Review,,,0.1
+ITEM-274,,Improvement,Major,In Dev,,,5.1
+ITEM-274,,Improvement,Major,Open,,,28.9
+ITEM-274,,Improvement,Major,Prod Ready,,,2.8
+ITEM-274,,Improvement,Major,UAT READY,,,0.1
+ITEM-275,,New Feature,Major,Prod Ready,,,1.7
+ITEM-276,,Improvement,Major,Beta Ready,,,33.8
+ITEM-276,,Improvement,Major,Beta Review,,,24.2
+ITEM-276,,Improvement,Major,Open,,,8.2
+ITEM-276,,Improvement,Major,Prod Ready,,,10.9
+ITEM-276,,Improvement,Major,QA Review,,,2.8
+ITEM-276,,Improvement,Major,UAT READY,,,0.1
+ITEM-276,,Improvement,Major,UAT Review,,,8.0
+ITEM-277,,Improvement,Major,Beta Ready,,,20.0
+ITEM-277,,Improvement,Major,Beta Review,,,3.1
+ITEM-277,,Improvement,Major,Open,,,8.3
+ITEM-277,,Improvement,Major,Prod Ready,,,10.8
+ITEM-277,,Improvement,Major,QA Review,,,45.9
+ITEM-278,,Story,Trivial,Beta Ready,,,0.1
+ITEM-278,,Story,Trivial,Beta Review,,,0.8
+ITEM-278,,Story,Trivial,Open,,,4.7
+ITEM-278,,Story,Trivial,Prod Ready,,,0.2
+ITEM-278,,Story,Trivial,QA Review,,,0.2
+ITEM-279,,Improvement,Trivial,Beta Review,,,2.7
+ITEM-279,,Improvement,Trivial,Open,,,1.1
+ITEM-279,,Improvement,Trivial,Prod Ready,,,2.3
+ITEM-279,,Improvement,Trivial,QA Review,,,0.2
+ITEM-279,,Improvement,Trivial,UAT READY,,,0.7
+ITEM-279,,Improvement,Trivial,UAT Review,,,1.3
+ITEM-280,,Story,Trivial,In Dev,,,0.2
+ITEM-280,,Story,Trivial,Open,,,6.2
+ITEM-280,,Story,Trivial,Prod Ready,,,0.2
+ITEM-280,,Story,Trivial,QA Review,,,0.8
+ITEM-280,,Story,Trivial,UAT READY,,,0.1
+ITEM-280,,Story,Trivial,UAT Review,,,0.7
+ITEM-281,,Story,Trivial,Beta Ready,,,0.1
+ITEM-281,,Story,Trivial,Beta Review,,,1.0
+ITEM-281,,Story,Trivial,In Dev,,,4.8
+ITEM-281,,Story,Trivial,Open,,,43.2
+ITEM-281,,Story,Trivial,Prod Ready,,,0.1
+ITEM-281,,Story,Trivial,QA Review,,,0.3
+ITEM-281,,Story,Trivial,UAT Review,,,49.6
+ITEM-282,,Improvement,Major,Beta Ready,,,0.1
+ITEM-282,,Improvement,Major,Beta Review,,,0.9
+ITEM-282,,Improvement,Major,In Dev,,,0.9
+ITEM-282,,Improvement,Major,Open,,,15.1
+ITEM-282,,Improvement,Major,Prod Ready,,,0.4
+ITEM-282,,Improvement,Major,QA Review,,,0.1
+ITEM-282,,Improvement,Major,UAT Review,,,3.8
+ITEM-283,,Improvement,Trivial,Beta Ready,,,0.1
+ITEM-283,,Improvement,Trivial,Beta Review,,,0.9
+ITEM-283,,Improvement,Trivial,In Dev,,,0.1
+ITEM-283,,Improvement,Trivial,Open,,,9.0
+ITEM-283,,Improvement,Trivial,Prod Ready,,,0.4
+ITEM-283,,Improvement,Trivial,QA Review,,,0.1
+ITEM-283,,Improvement,Trivial,UAT Review,,,4.9
+ITEM-284,,Story,Trivial,Beta Ready,,,0.2
+ITEM-284,,Story,Trivial,Beta Review,,,4.7
+ITEM-284,,Story,Trivial,Open,,,5.9
+ITEM-284,,Story,Trivial,Prod Ready,,,0.4
+ITEM-284,,Story,Trivial,QA Review,,,0.4
+ITEM-284,,Story,Trivial,UAT READY,,,0.8
+ITEM-284,,Story,Trivial,UAT Review,,,1.0
+ITEM-285,,Improvement,Blocker,Beta Ready,,,0.1
+ITEM-285,,Improvement,Blocker,Beta Review,,,0.8
+ITEM-285,,Improvement,Blocker,Open,,,20.0
+ITEM-285,,Improvement,Blocker,Prod Ready,,,0.1
+ITEM-285,,Improvement,Blocker,QA Review,,,0.2
+ITEM-285,,Improvement,Blocker,UAT READY,,,1.6
+ITEM-285,,Improvement,Blocker,UAT Review,,,4.2
+ITEM-286,,Improvement,Trivial,Beta Ready,,,0.2
+ITEM-286,,Improvement,Trivial,Beta Review,,,0.6
+ITEM-286,,Improvement,Trivial,Open,,,6.9
+ITEM-286,,Improvement,Trivial,Prod Ready,,,0.3
+ITEM-286,,Improvement,Trivial,QA Review,,,0.1
+ITEM-286,,Improvement,Trivial,UAT Review,,,17.9
+ITEM-287,,Improvement,Trivial,Beta Review,,,0.1
+ITEM-287,,Improvement,Trivial,In Dev,,,0.1
+ITEM-287,,Improvement,Trivial,Open,,,8.9
+ITEM-287,,Improvement,Trivial,Prod Ready,,,0.3
+ITEM-287,,Improvement,Trivial,UAT Review,,,69.0
+ITEM-288,,Story,Trivial,Beta Review,,,12.6
+ITEM-288,,Story,Trivial,Open,,,1.5
+ITEM-288,,Story,Trivial,Prod Ready,,,1.3
+ITEM-288,,Story,Trivial,QA Review,,,0.7
+ITEM-289,,Improvement,Trivial,In Dev,,,0.3
+ITEM-289,,Improvement,Trivial,Open,,,0.7
+ITEM-289,,Improvement,Trivial,Prod Ready,,,0.7
+ITEM-289,,Improvement,Trivial,QA Review,,,29.0
+ITEM-289,,Improvement,Trivial,UAT Review,,,0.1
+ITEM-290,,Improvement,Trivial,Beta Review,,,5.2
+ITEM-290,,Improvement,Trivial,Open,,,0.9
+ITEM-290,,Improvement,Trivial,Prod Ready,,,1.1
+ITEM-291,,Improvement,Trivial,Open,,,0.1
+ITEM-291,,Improvement,Trivial,Prod Ready,,,5.0
+ITEM-292,,Improvement,Trivial,Beta Review,,,0.1
+ITEM-292,,Improvement,Trivial,Open,,,3.7
+ITEM-292,,Improvement,Trivial,Prod Ready,,,1.0
+ITEM-292,,Improvement,Trivial,UAT Review,,,0.2
+ITEM-293,,Story,Trivial,Beta Ready,,,0.9
+ITEM-293,,Story,Trivial,Beta Review,,,3.2
+ITEM-293,,Story,Trivial,Open,,,56.0
+ITEM-293,,Story,Trivial,Prod Ready,,,0.5
+ITEM-293,,Story,Trivial,UAT Review,,,8.9
+ITEM-294,,Improvement,Major,Beta Ready,,,2.2
+ITEM-294,,Improvement,Major,Beta Review,,,3.8
+ITEM-294,,Improvement,Major,Code Review,,,2.2
+ITEM-294,,Improvement,Major,In Dev,,,2.9
+ITEM-294,,Improvement,Major,Open,,,6.2
+ITEM-294,,Improvement,Major,Prod Ready,,,12.9
+ITEM-294,,Improvement,Major,QA Review,,,22.7
+ITEM-294,,Improvement,Major,UAT READY,,,13.8
+ITEM-294,,Improvement,Major,UAT Review,,,1.1
+ITEM-295,,Improvement,Trivial,Beta Ready,,,0.2
+ITEM-295,,Improvement,Trivial,Beta Review,,,0.1
+ITEM-295,,Improvement,Trivial,Open,,,5.0
+ITEM-295,,Improvement,Trivial,Prod Ready,,,1.0
+ITEM-295,,Improvement,Trivial,UAT Review,,,0.8
+ITEM-296,,Story,Trivial,Beta Ready,,,4.7
+ITEM-296,,Story,Trivial,Beta Review,,,6.3
+ITEM-296,,Story,Trivial,Open,,,6.8
+ITEM-296,,Story,Trivial,Prod Ready,,,0.4
+ITEM-296,,Story,Trivial,UAT Review,,,45.3
+ITEM-297,,Improvement,Trivial,Beta Ready,,,1.2
+ITEM-297,,Improvement,Trivial,Beta Review,,,7.0
+ITEM-297,,Improvement,Trivial,In Dev,,,3.0
+ITEM-297,,Improvement,Trivial,Open,,,27.7
+ITEM-297,,Improvement,Trivial,Prod Ready,,,1.0
+ITEM-297,,Improvement,Trivial,QA Review,,,1.3
+ITEM-297,,Improvement,Trivial,UAT READY,,,0.1
+ITEM-297,,Improvement,Trivial,UAT Review,,,3.7
+ITEM-298,,Improvement,Trivial,Beta Review,,,0.8
+ITEM-298,,Improvement,Trivial,Open,,,1.0
+ITEM-298,,Improvement,Trivial,Prod Ready,,,2.9
+ITEM-298,,Improvement,Trivial,QA Review,,,3.0
+ITEM-298,,Improvement,Trivial,UAT Review,,,0.1
+ITEM-299,,Improvement,Trivial,Beta Review,,,6.1
+ITEM-299,,Improvement,Trivial,In Dev,,,32.7
+ITEM-299,,Improvement,Trivial,Open,,,20.0
+ITEM-299,,Improvement,Trivial,Prod Ready,,,0.5
+ITEM-300,,Story,Major,Beta Ready,,,5.9
+ITEM-300,,Story,Major,Beta Review,,,58.1
+ITEM-300,,Story,Major,In Dev,,,6.2
+ITEM-300,,Story,Major,Open,,,0.7
+ITEM-300,,Story,Major,Prod Ready,,,8.8
+ITEM-300,,Story,Major,QA Review,,,59.2
+ITEM-300,,Story,Major,UAT READY,,,0.8
+ITEM-300,,Story,Major,UAT Review,,,67.2
+ITEM-301,,Story,Trivial,Beta Review,,,0.7
+ITEM-301,,Story,Trivial,Open,,,8.0
+ITEM-301,,Story,Trivial,Prod Ready,,,0.3
+ITEM-302,,Improvement,Critical,Beta Ready,,,28.3
+ITEM-302,,Improvement,Critical,Beta Review,,,15.0
+ITEM-302,,Improvement,Critical,In Dev,,,39.9
+ITEM-302,,Improvement,Critical,Open,,,12.1
+ITEM-302,,Improvement,Critical,Prod Ready,,,10.6
+ITEM-302,,Improvement,Critical,QA Review,,,14.8
+ITEM-302,,Improvement,Critical,UAT READY,,,6.0
+ITEM-302,,Improvement,Critical,UAT Review,,,10.1
+ITEM-303,,Story,Trivial,Beta Ready,,,4.7
+ITEM-303,,Story,Trivial,Beta Review,,,6.2
+ITEM-303,,Story,Trivial,In Dev,,,9.3
+ITEM-303,,Story,Trivial,Open,,,6.0
+ITEM-303,,Story,Trivial,Prod Ready,,,0.5
+ITEM-303,,Story,Trivial,QA Review,,,15.0
+ITEM-304,,Improvement,Critical,Beta Ready,,,0.1
+ITEM-304,,Improvement,Critical,Open,,,0.7
+ITEM-304,,Improvement,Critical,Prod Ready,,,0.1
+ITEM-304,,Improvement,Critical,QA Review,,,0.1
+ITEM-304,,Improvement,Critical,UAT READY,,,0.1
+ITEM-305,,Improvement,Major,Beta Ready,,,0.8
+ITEM-305,,Improvement,Major,Open,,,51.1
+ITEM-305,,Improvement,Major,Prod Ready,,,7.4
+ITEM-305,,Improvement,Major,QA Review,,,3.9
+ITEM-305,,Improvement,Major,UAT READY,,,0.1
+ITEM-305,,Improvement,Major,UAT Review,,,9.0
+ITEM-306,,Improvement,Major,Beta Review,,,0.1
+ITEM-306,,Improvement,Major,Code Review,,,23.0
+ITEM-306,,Improvement,Major,Open,,,27.2
+ITEM-306,,Improvement,Major,Prod Ready,,,90.9
+ITEM-306,,Improvement,Major,QA Review,,,3.9
+ITEM-306,,Improvement,Major,UAT READY,,,2.0
+ITEM-306,,Improvement,Major,UAT Review,,,7.0
+ITEM-307,,Improvement,Major,Beta Ready,,,6.8
+ITEM-307,,Improvement,Major,Beta Review,,,15.1
+ITEM-307,,Improvement,Major,In Dev,,,23.2
+ITEM-307,,Improvement,Major,Open,,,27.0
+ITEM-307,,Improvement,Major,Prod Ready,,,54.1
+ITEM-307,,Improvement,Major,QA Review,,,4.8
+ITEM-307,,Improvement,Major,UAT READY,,,1.1
+ITEM-307,,Improvement,Major,UAT Review,,,7.1
+ITEM-308,,Improvement,Trivial,Beta Ready,,,0.1
+ITEM-308,,Improvement,Trivial,Beta Review,,,1.0
+ITEM-308,,Improvement,Trivial,Open,,,4.1
+ITEM-308,,Improvement,Trivial,QA Review,,,3.0
+ITEM-308,,Improvement,Trivial,UAT Review,,,2.0
+ITEM-309,,Story,Trivial,Beta Ready,,,3.0
+ITEM-309,,Story,Trivial,Beta Review,,,1.9
+ITEM-309,,Story,Trivial,In Dev,,,13.2
+ITEM-309,,Story,Trivial,Open,,,14.9
+ITEM-309,,Story,Trivial,Prod Ready,,,8.2
+ITEM-309,,Story,Trivial,QA Review,,,3.1
+ITEM-309,,Story,Trivial,UAT READY,,,2.9
+ITEM-309,,Story,Trivial,UAT Review,,,4.2
+ITEM-310,,Story,Trivial,Open,,,2.2
+ITEM-310,,Story,Trivial,Prod Ready,,,0.1
+ITEM-310,,Story,Trivial,QA Review,,,0.1
+ITEM-310,,Story,Trivial,UAT Review,,,1.9
+ITEM-311,,Story,Trivial,Beta Ready,,,0.1
+ITEM-311,,Story,Trivial,Open,,,5.2
+ITEM-311,,Story,Trivial,Prod Ready,,,0.4
+ITEM-311,,Story,Trivial,QA Review,,,0.9
+ITEM-311,,Story,Trivial,UAT READY,,,0.1
+ITEM-311,,Story,Trivial,UAT Review,,,1.7
+ITEM-312,,Improvement,Major,Beta Ready,,,0.1
+ITEM-312,,Improvement,Major,Beta Review,,,4.9
+ITEM-312,,Improvement,Major,In Dev,,,1.0
+ITEM-312,,Improvement,Major,Open,,,4.8
+ITEM-312,,Improvement,Major,Prod Ready,,,2.3
+ITEM-312,,Improvement,Major,QA Review,,,0.4
+ITEM-312,,Improvement,Major,UAT READY,,,0.7
+ITEM-313,,Improvement,Major,Beta Ready,,,0.1
+ITEM-313,,Improvement,Major,Beta Review,,,0.8
+ITEM-313,,Improvement,Major,In Dev,,,0.9
+ITEM-313,,Improvement,Major,Open,,,4.9
+ITEM-313,,Improvement,Major,Prod Ready,,,26.1
+ITEM-313,,Improvement,Major,QA Review,,,1.0
+ITEM-313,,Improvement,Major,UAT READY,,,0.2
+ITEM-313,,Improvement,Major,UAT Review,,,4.9
+ITEM-314,,Improvement,Major,Beta Review,,,0.8
+ITEM-314,,Improvement,Major,In Dev,,,0.9
+ITEM-314,,Improvement,Major,Open,,,4.9
+ITEM-314,,Improvement,Major,Prod Ready,,,26.1
+ITEM-314,,Improvement,Major,QA Review,,,1.2
+ITEM-314,,Improvement,Major,UAT Review,,,4.9
+ITEM-315,,New Feature,Trivial,Beta Ready,,,31.0
+ITEM-315,,New Feature,Trivial,Beta Review,,,19.9
+ITEM-315,,New Feature,Trivial,In Dev,,,2.9
+ITEM-315,,New Feature,Trivial,Open,,,1.0
+ITEM-315,,New Feature,Trivial,Prod Ready,,,7.9
+ITEM-315,,New Feature,Trivial,QA Review,,,0.8
+ITEM-315,,New Feature,Trivial,UAT READY,,,0.1
+ITEM-316,,Story,Trivial,Beta Ready,,,13.7
+ITEM-316,,Story,Trivial,Open,,,32.0
+ITEM-316,,Story,Trivial,Prod Ready,,,16.3
+ITEM-316,,Story,Trivial,QA Review,,,10.1
+ITEM-316,,Story,Trivial,UAT READY,,,7.8
+ITEM-316,,Story,Trivial,UAT Review,,,0.3
+ITEM-317,,Story,Trivial,Beta Review,,,0.8
+ITEM-317,,Story,Trivial,In Dev,,,3.1
+ITEM-317,,Story,Trivial,Open,,,3.1
+ITEM-317,,Story,Trivial,Prod Ready,,,0.3
+ITEM-317,,Story,Trivial,QA Review,,,1.0
+ITEM-317,,Story,Trivial,UAT READY,,,0.8
+ITEM-317,,Story,Trivial,UAT Review,,,0.1
+ITEM-318,,Story,Trivial,Beta Ready,,,0.1
+ITEM-318,,Story,Trivial,In Dev,,,6.3
+ITEM-318,,Story,Trivial,Open,,,49.9
+ITEM-318,,Story,Trivial,Prod Ready,,,0.2
+ITEM-318,,Story,Trivial,QA Review,,,9.7
+ITEM-318,,Story,Trivial,UAT READY,,,1.3
+ITEM-318,,Story,Trivial,UAT Review,,,5.7
+ITEM-319,,Improvement,Major,In Dev,,,12.7
+ITEM-319,,Improvement,Major,Open,,,1.0
+ITEM-319,,Improvement,Major,Prod Ready,,,15.2
+ITEM-319,,Improvement,Major,QA Review,,,0.2
+ITEM-319,,Improvement,Major,UAT Review,,,0.8
+ITEM-320,,Improvement,Major,Beta Review,,,0.1
+ITEM-320,,Improvement,Major,In Dev,,,12.8
+ITEM-320,,Improvement,Major,Open,,,1.0
+ITEM-320,,Improvement,Major,Prod Ready,,,15.2
+ITEM-320,,Improvement,Major,QA Review,,,0.2
+ITEM-320,,Improvement,Major,UAT READY,,,0.1
+ITEM-320,,Improvement,Major,UAT Review,,,0.7
+ITEM-321,,Story,Trivial,Beta Ready,,,1.2
+ITEM-321,,Story,Trivial,Beta Review,,,1.8
+ITEM-321,,Story,Trivial,In Dev,,,5.9
+ITEM-321,,Story,Trivial,Open,,,8.1
+ITEM-321,,Story,Trivial,Prod Ready,,,0.2
+ITEM-321,,Story,Trivial,QA Review,,,1.1
+ITEM-321,,Story,Trivial,UAT READY,,,0.9
+ITEM-321,,Story,Trivial,UAT Review,,,11.9
+ITEM-322,,Story,Trivial,Beta Review,,,0.1
+ITEM-322,,Story,Trivial,In Dev,,,1.0
+ITEM-322,,Story,Trivial,Open,,,8.0
+ITEM-322,,Story,Trivial,Prod Ready,,,0.1
+ITEM-322,,Story,Trivial,UAT READY,,,0.7
+ITEM-323,,Improvement,Major,Beta Review,,,16.8
+ITEM-323,,Improvement,Major,In Dev,,,6.9
+ITEM-323,,Improvement,Major,Open,,,19.2
+ITEM-323,,Improvement,Major,Prod Ready,,,10.2
+ITEM-323,,Improvement,Major,UAT Review,,,45.1
+ITEM-324,,Improvement,Trivial,Beta Review,,,0.9
+ITEM-324,,Improvement,Trivial,In Dev,,,0.2
+ITEM-324,,Improvement,Trivial,Open,,,0.8
+ITEM-324,,Improvement,Trivial,Prod Ready,,,0.4
+ITEM-324,,Improvement,Trivial,QA Review,,,0.1
+ITEM-324,,Improvement,Trivial,UAT Review,,,0.7
+ITEM-325,,Story,Trivial,Beta Ready,,,0.8
+ITEM-325,,Story,Trivial,In Dev,,,2.2
+ITEM-325,,Story,Trivial,Open,,,4.0
+ITEM-325,,Story,Trivial,Prod Ready,,,1.2
+ITEM-325,,Story,Trivial,QA Review,,,0.2
+ITEM-325,,Story,Trivial,UAT READY,,,4.9
+ITEM-325,,Story,Trivial,UAT Review,,,1.1
+ITEM-326,,Story,Trivial,Beta Ready,,,0.2
+ITEM-326,,Story,Trivial,Beta Review,,,2.0
+ITEM-326,,Story,Trivial,In Dev,,,0.3
+ITEM-326,,Story,Trivial,Open,,,0.8
+ITEM-326,,Story,Trivial,Prod Ready,,,0.1
+ITEM-326,,Story,Trivial,UAT Review,,,3.7
+ITEM-327,,Story,Trivial,Beta Ready,,,3.0
+ITEM-327,,Story,Trivial,Beta Review,,,0.2
+ITEM-327,,Story,Trivial,In Dev,,,1.9
+ITEM-327,,Story,Trivial,Open,,,3.3
+ITEM-327,,Story,Trivial,Prod Ready,,,3.1
+ITEM-327,,Story,Trivial,QA Review,,,0.1
+ITEM-327,,Story,Trivial,UAT READY,,,1.0
+ITEM-327,,Story,Trivial,UAT Review,,,0.6
+ITEM-328,,Improvement,Trivial,Beta Ready,,,1.1
+ITEM-328,,Improvement,Trivial,Open,,,7.0
+ITEM-328,,Improvement,Trivial,Prod Ready,,,2.0
+ITEM-328,,Improvement,Trivial,QA Review,,,4.9
+ITEM-328,,Improvement,Trivial,UAT READY,,,0.1
+ITEM-328,,Improvement,Trivial,UAT Review,,,0.2
+ITEM-329,,Improvement,Major,Beta Ready,,,3.0
+ITEM-329,,Improvement,Major,Beta Review,,,8.2
+ITEM-329,,Improvement,Major,In Dev,,,1.0
+ITEM-329,,Improvement,Major,Open,,,18.0
+ITEM-329,,Improvement,Major,Prod Ready,,,16.8
+ITEM-329,,Improvement,Major,QA Review,,,4.9
+ITEM-329,,Improvement,Major,UAT Review,,,39.0
+ITEM-330,,Story,Trivial,Beta Ready,,,0.4
+ITEM-330,,Story,Trivial,Beta Review,,,24.8
+ITEM-330,,Story,Trivial,In Dev,,,23.9
+ITEM-330,,Story,Trivial,Open,,,38.8
+ITEM-330,,Story,Trivial,Prod Ready,,,0.2
+ITEM-330,,Story,Trivial,QA Review,,,6.3
+ITEM-330,,Story,Trivial,UAT READY,,,0.9
+ITEM-330,,Story,Trivial,UAT Review,,,2.9
+ITEM-331,,Improvement,Major,Beta Ready,,,3.0
+ITEM-331,,Improvement,Major,Beta Review,,,8.0
+ITEM-331,,Improvement,Major,In Dev,,,6.0
+ITEM-331,,Improvement,Major,Open,,,12.1
+ITEM-331,,Improvement,Major,Prod Ready,,,17.0
+ITEM-331,,Improvement,Major,QA Review,,,0.7
+ITEM-331,,Improvement,Major,UAT Review,,,44.1
+ITEM-332,,Story,Trivial,Beta Ready,,,1.0
+ITEM-332,,Story,Trivial,Beta Review,,,0.7
+ITEM-332,,Story,Trivial,In Dev,,,2.8
+ITEM-332,,Story,Trivial,Open,,,3.2
+ITEM-332,,Story,Trivial,QA Review,,,0.2
+ITEM-332,,Story,Trivial,UAT READY,,,0.1
+ITEM-333,,Improvement,Trivial,Beta Ready,,,0.7
+ITEM-333,,Improvement,Trivial,In Dev,,,0.1
+ITEM-333,,Improvement,Trivial,Open,,,1.0
+ITEM-333,,Improvement,Trivial,Prod Ready,,,7.3
+ITEM-333,,Improvement,Trivial,QA Review,,,0.2
+ITEM-334,,Story,Trivial,Beta Review,,,0.8
+ITEM-334,,Story,Trivial,Open,,,1.1
+ITEM-334,,Story,Trivial,Prod Ready,,,0.3
+ITEM-335,,Story,Trivial,Beta Ready,,,3.2
+ITEM-335,,Story,Trivial,Beta Review,,,0.9
+ITEM-335,,Story,Trivial,Open,,,2.1
+ITEM-335,,Story,Trivial,Prod Ready,,,9.8
+ITEM-335,,Story,Trivial,QA Review,,,7.2
+ITEM-335,,Story,Trivial,UAT Review,,,14.9
+ITEM-336,,Story,Trivial,Beta Ready,,,3.1
+ITEM-336,,Story,Trivial,Beta Review,,,0.7
+ITEM-336,,Story,Trivial,In Dev,,,0.3
+ITEM-336,,Story,Trivial,Open,,,1.9
+ITEM-336,,Story,Trivial,Prod Ready,,,9.9
+ITEM-336,,Story,Trivial,QA Review,,,6.9
+ITEM-336,,Story,Trivial,UAT READY,,,0.1
+ITEM-336,,Story,Trivial,UAT Review,,,14.9
+ITEM-337,,Improvement,Major,Beta Ready,,,1.2
+ITEM-337,,Improvement,Major,Beta Review,,,7.0
+ITEM-337,,Improvement,Major,In Dev,,,8.3
+ITEM-337,,Improvement,Major,Open,,,26.9
+ITEM-337,,Improvement,Major,Prod Ready,,,21.8
+ITEM-337,,Improvement,Major,QA Review,,,12.8
+ITEM-337,,Improvement,Major,UAT READY,,,0.1
+ITEM-337,,Improvement,Major,UAT Review,,,1.9
+ITEM-338,,Improvement,Major,Beta Ready,,,1.0
+ITEM-338,,Improvement,Major,Beta Review,,,7.0
+ITEM-338,,Improvement,Major,In Dev,,,9.0
+ITEM-338,,Improvement,Major,Open,,,26.9
+ITEM-338,,Improvement,Major,Prod Ready,,,21.8
+ITEM-338,,Improvement,Major,QA Review,,,12.0
+ITEM-338,,Improvement,Major,UAT READY,,,0.2
+ITEM-338,,Improvement,Major,UAT Review,,,2.0
+ITEM-339,,Improvement,Trivial,Beta Ready,,,0.2
+ITEM-339,,Improvement,Trivial,In Dev,,,3.0
+ITEM-339,,Improvement,Trivial,Open,,,3.3
+ITEM-339,,Improvement,Trivial,Prod Ready,,,1.1
+ITEM-339,,Improvement,Trivial,QA Review,,,0.9
+ITEM-339,,Improvement,Trivial,UAT READY,,,0.1
+ITEM-339,,Improvement,Trivial,UAT Review,,,0.7
+ITEM-340,,Story,Trivial,Beta Ready,,,5.3
+ITEM-340,,Story,Trivial,Beta Review,,,0.7
+ITEM-340,,Story,Trivial,In Dev,,,3.7
+ITEM-340,,Story,Trivial,Open,,,9.1
+ITEM-340,,Story,Trivial,Prod Ready,,,29.3
+ITEM-340,,Story,Trivial,QA Review,,,2.3
+ITEM-340,,Story,Trivial,UAT READY,,,0.7
+ITEM-340,,Story,Trivial,UAT Review,,,28.0
+ITEM-341,,Improvement,Trivial,Beta Review,,,0.1
+ITEM-341,,Improvement,Trivial,In Dev,,,0.2
+ITEM-341,,Improvement,Trivial,Open,,,17.8
+ITEM-341,,Improvement,Trivial,Prod Ready,,,7.1
+ITEM-341,,Improvement,Trivial,QA Review,,,1.0
+ITEM-341,,Improvement,Trivial,UAT READY,,,1.8
+ITEM-341,,Improvement,Trivial,UAT Review,,,7.2
+ITEM-342,,Improvement,Major,Beta Ready,,,2.2
+ITEM-342,,Improvement,Major,Beta Review,,,1.1
+ITEM-342,,Improvement,Major,In Dev,,,7.2
+ITEM-342,,Improvement,Major,Open,,,1.0
+ITEM-342,,Improvement,Major,Prod Ready,,,5.1
+ITEM-342,,Improvement,Major,QA Review,,,12.2
+ITEM-342,,Improvement,Major,UAT READY,,,14.6
+ITEM-342,,Improvement,Major,UAT Review,,,13.9
+ITEM-343,,Improvement,Trivial,Beta Ready,,,0.1
+ITEM-343,,Improvement,Trivial,Beta Review,,,0.7
+ITEM-343,,Improvement,Trivial,Code Review,,,1.6
+ITEM-343,,Improvement,Trivial,Open,,,22.4
+ITEM-343,,Improvement,Trivial,Prod Ready,,,20.3
+ITEM-343,,Improvement,Trivial,QA Review,,,7.0
+ITEM-343,,Improvement,Trivial,UAT READY,,,4.1
+ITEM-343,,Improvement,Trivial,UAT Review,,,16.0
+ITEM-344,,Improvement,Trivial,Beta Review,,,0.9
+ITEM-344,,Improvement,Trivial,In Dev,,,9.0
+ITEM-344,,Improvement,Trivial,Open,,,15.3
+ITEM-344,,Improvement,Trivial,Prod Ready,,,22.0
+ITEM-344,,Improvement,Trivial,QA Review,,,6.1
+ITEM-344,,Improvement,Trivial,UAT READY,,,0.7
+ITEM-344,,Improvement,Trivial,UAT Review,,,19.2
+ITEM-345,,Improvement,Trivial,Beta Ready,,,0.2
+ITEM-345,,Improvement,Trivial,Beta Review,,,0.8
+ITEM-345,,Improvement,Trivial,In Dev,,,2.0
+ITEM-345,,Improvement,Trivial,Open,,,22.4
+ITEM-345,,Improvement,Trivial,Prod Ready,,,20.2
+ITEM-345,,Improvement,Trivial,QA Review,,,5.9
+ITEM-345,,Improvement,Trivial,UAT READY,,,12.8
+ITEM-345,,Improvement,Trivial,UAT Review,,,8.1
+ITEM-346,,Improvement,Trivial,Beta Ready,,,0.1
+ITEM-346,,Improvement,Trivial,Beta Review,,,1.8
+ITEM-346,,Improvement,Trivial,Code Review,,,0.8
+ITEM-346,,Improvement,Trivial,In Dev,,,2.9
+ITEM-346,,Improvement,Trivial,Open,,,20.2
+ITEM-346,,Improvement,Trivial,Prod Ready,,,23.1
+ITEM-346,,Improvement,Trivial,QA Review,,,6.1
+ITEM-346,,Improvement,Trivial,UAT READY,,,0.9
+ITEM-346,,Improvement,Trivial,UAT Review,,,17.2
+ITEM-347,,Improvement,Trivial,Beta Ready,,,7.0
+ITEM-347,,Improvement,Trivial,Beta Review,,,1.1
+ITEM-347,,Improvement,Trivial,In Dev,,,8.1
+ITEM-347,,Improvement,Trivial,Open,,,1.1
+ITEM-347,,Improvement,Trivial,Prod Ready,,,6.7
+ITEM-347,,Improvement,Trivial,QA Review,,,14.1
+ITEM-347,,Improvement,Trivial,UAT READY,,,11.9
+ITEM-347,,Improvement,Trivial,UAT Review,,,8.8
+ITEM-348,,Improvement,Trivial,Beta Review,,,1.1
+ITEM-348,,Improvement,Trivial,In Dev,,,7.2
+ITEM-348,,Improvement,Trivial,Open,,,1.0
+ITEM-348,,Improvement,Trivial,Prod Ready,,,5.1
+ITEM-348,,Improvement,Trivial,QA Review,,,26.0
+ITEM-348,,Improvement,Trivial,UAT READY,,,0.8
+ITEM-348,,Improvement,Trivial,UAT Review,,,16.1
+ITEM-349,,Improvement,Major,Beta Ready,,,1.8
+ITEM-349,,Improvement,Major,Beta Review,,,1.2
+ITEM-349,,Improvement,Major,In Dev,,,2.2
+ITEM-349,,Improvement,Major,Open,,,6.0
+ITEM-349,,Improvement,Major,Prod Ready,,,5.1
+ITEM-349,,Improvement,Major,QA Review,,,26.0
+ITEM-349,,Improvement,Major,UAT READY,,,0.8
+ITEM-349,,Improvement,Major,UAT Review,,,14.3
+ITEM-350,,Improvement,Major,Beta Ready,,,0.9
+ITEM-350,,Improvement,Major,Beta Review,,,1.1
+ITEM-350,,Improvement,Major,In Dev,,,8.1
+ITEM-350,,Improvement,Major,Open,,,1.1
+ITEM-350,,Improvement,Major,Prod Ready,,,6.7
+ITEM-350,,Improvement,Major,QA Review,,,26.0
+ITEM-350,,Improvement,Major,UAT Review,,,15.0
+ITEM-351,,Story,Trivial,Beta Ready,,,1.1
+ITEM-351,,Story,Trivial,Beta Review,,,1.3
+ITEM-351,,Story,Trivial,In Dev,,,0.1
+ITEM-351,,Story,Trivial,Open,,,23.9
+ITEM-351,,Story,Trivial,Prod Ready,,,4.7
+ITEM-351,,Story,Trivial,QA Review,,,10.8
+ITEM-351,,Story,Trivial,UAT READY,,,0.4
+ITEM-351,,Story,Trivial,UAT Review,,,7.8
+ITEM-352,,Improvement,Trivial,Beta Ready,,,1.1
+ITEM-352,,Improvement,Trivial,Beta Review,,,6.0
+ITEM-352,,Improvement,Trivial,In Dev,,,0.1
+ITEM-352,,Improvement,Trivial,Open,,,23.9
+ITEM-352,,Improvement,Trivial,Prod Ready,,,0.1
+ITEM-352,,Improvement,Trivial,QA Review,,,10.8
+ITEM-352,,Improvement,Trivial,UAT READY,,,0.3
+ITEM-352,,Improvement,Trivial,UAT Review,,,7.9
+ITEM-353,,Story,Trivial,Beta Ready,,,1.8
+ITEM-353,,Story,Trivial,Beta Review,,,0.1
+ITEM-353,,Story,Trivial,In Dev,,,0.2
+ITEM-353,,Story,Trivial,Open,,,6.0
+ITEM-353,,Story,Trivial,Prod Ready,,,0.2
+ITEM-353,,Story,Trivial,QA Review,,,1.0
+ITEM-353,,Story,Trivial,UAT READY,,,0.1
+ITEM-353,,Story,Trivial,UAT Review,,,6.0
+ITEM-354,,Story,Trivial,Open,,,4.8
+ITEM-354,,Story,Trivial,Prod Ready,,,1.0
+ITEM-354,,Story,Trivial,QA Review,,,0.1
+ITEM-354,,Story,Trivial,UAT READY,,,0.2
+ITEM-354,,Story,Trivial,UAT Review,,,0.9
+ITEM-355,,Story,Trivial,In Dev,,,3.1
+ITEM-355,,Story,Trivial,Open,,,0.2
+ITEM-356,,Improvement,Trivial,Beta Ready,,,0.1
+ITEM-356,,Improvement,Trivial,Beta Review,,,0.1
+ITEM-356,,Improvement,Trivial,Code Review,,,18.1
+ITEM-356,,Improvement,Trivial,Open,,,12.3
+ITEM-356,,Improvement,Trivial,Prod Ready,,,12.7
+ITEM-356,,Improvement,Trivial,QA Review,,,8.8
+ITEM-356,,Improvement,Trivial,UAT Review,,,16.8
+ITEM-357,,Improvement,Trivial,Beta Ready,,,0.1
+ITEM-357,,Improvement,Trivial,Beta Review,,,0.1
+ITEM-357,,Improvement,Trivial,Code Review,,,4.0
+ITEM-357,,Improvement,Trivial,In Dev,,,5.4
+ITEM-357,,Improvement,Trivial,Open,,,20.9
+ITEM-357,,Improvement,Trivial,Prod Ready,,,12.7
+ITEM-357,,Improvement,Trivial,QA Review,,,8.8
+ITEM-357,,Improvement,Trivial,UAT Review,,,16.8
+ITEM-358,,Improvement,Trivial,Beta Ready,,,0.1
+ITEM-358,,Improvement,Trivial,Beta Review,,,0.1
+ITEM-358,,Improvement,Trivial,Code Review,,,4.0
+ITEM-358,,Improvement,Trivial,In Dev,,,14.0
+ITEM-358,,Improvement,Trivial,Open,,,12.3
+ITEM-358,,Improvement,Trivial,Prod Ready,,,12.7
+ITEM-358,,Improvement,Trivial,QA Review,,,8.8
+ITEM-358,,Improvement,Trivial,UAT Review,,,16.8
+ITEM-359,,Story,Trivial,Beta Review,,,0.1
+ITEM-359,,Story,Trivial,Open,,,1.0
+ITEM-359,,Story,Trivial,Prod Ready,,,1.0
+ITEM-360,,Story,Trivial,Beta Ready,,,1.1
+ITEM-360,,Story,Trivial,Beta Review,,,0.8
+ITEM-360,,Story,Trivial,In Dev,,,0.9
+ITEM-360,,Story,Trivial,Open,,,4.9
+ITEM-360,,Story,Trivial,Prod Ready,,,0.2
+ITEM-360,,Story,Trivial,QA Review,,,0.2
+ITEM-360,,Story,Trivial,UAT READY,,,0.1
+ITEM-361,,Improvement,Trivial,Beta Ready,,,1.9
+ITEM-361,,Improvement,Trivial,Beta Review,,,39.2
+ITEM-361,,Improvement,Trivial,Code Review,,,0.7
+ITEM-361,,Improvement,Trivial,Open,,,6.2
+ITEM-361,,Improvement,Trivial,Prod Ready,,,3.0
+ITEM-361,,Improvement,Trivial,QA Review,,,0.1
+ITEM-361,,Improvement,Trivial,UAT READY,,,0.1
+ITEM-361,,Improvement,Trivial,UAT Review,,,13.0
+ITEM-362,,Improvement,Trivial,Beta Ready,,,0.1
+ITEM-362,,Improvement,Trivial,Beta Review,,,0.6
+ITEM-362,,Improvement,Trivial,In Dev,,,0.1
+ITEM-362,,Improvement,Trivial,Open,,,1.1
+ITEM-362,,Improvement,Trivial,Prod Ready,,,0.4
+ITEM-362,,Improvement,Trivial,QA Review,,,0.1
+ITEM-362,,Improvement,Trivial,UAT READY,,,1.0
+ITEM-363,,Improvement,Trivial,In Dev,,,14.0
+ITEM-363,,Improvement,Trivial,QA Review,,,12.9
+ITEM-364,,Improvement,Trivial,Code Review,,,12.9
+ITEM-364,,Improvement,Trivial,Open,,,14.0
+ITEM-365,,Improvement,Trivial,Beta Review,,,1.9
+ITEM-365,,Improvement,Trivial,Open,,,5.3
+ITEM-365,,Improvement,Trivial,Prod Ready,,,0.1
+ITEM-366,,Story,Trivial,Beta Ready,,,0.1
+ITEM-366,,Story,Trivial,Beta Review,,,0.1
+ITEM-366,,Story,Trivial,In Dev,,,2.9
+ITEM-366,,Story,Trivial,Open,,,4.1
+ITEM-366,,Story,Trivial,Prod Ready,,,0.1
+ITEM-366,,Story,Trivial,QA Review,,,4.7
+ITEM-366,,Story,Trivial,UAT READY,,,0.1
+ITEM-366,,Story,Trivial,UAT Review,,,8.9
+ITEM-367,,Story,Trivial,Beta Ready,,,0.3
+ITEM-367,,Story,Trivial,Beta Review,,,0.6
+ITEM-367,,Story,Trivial,In Dev,,,4.9
+ITEM-367,,Story,Trivial,Open,,,3.2
+ITEM-367,,Story,Trivial,Prod Ready,,,0.3
+ITEM-367,,Story,Trivial,QA Review,,,0.1
+ITEM-367,,Story,Trivial,UAT READY,,,0.9
+ITEM-368,,Improvement,Trivial,Beta Ready,,,0.9
+ITEM-368,,Improvement,Trivial,Beta Review,,,5.3
+ITEM-368,,Improvement,Trivial,In Dev,,,4.1
+ITEM-368,,Improvement,Trivial,Open,,,13.1
+ITEM-368,,Improvement,Trivial,Prod Ready,,,2.6
+ITEM-368,,Improvement,Trivial,QA Review,,,33.8
+ITEM-368,,Improvement,Trivial,UAT READY,,,0.9
+ITEM-368,,Improvement,Trivial,UAT Review,,,5.1
+ITEM-369,,Improvement,Trivial,Beta Ready,,,3.0
+ITEM-369,,Improvement,Trivial,Beta Review,,,2.9
+ITEM-369,,Improvement,Trivial,In Dev,,,6.2
+ITEM-369,,Improvement,Trivial,Open,,,10.0
+ITEM-369,,Improvement,Trivial,Prod Ready,,,7.8
+ITEM-369,,Improvement,Trivial,QA Review,,,28.8
+ITEM-369,,Improvement,Trivial,UAT READY,,,6.0
+ITEM-369,,Improvement,Trivial,UAT Review,,,1.2
+ITEM-370,,Improvement,Trivial,Beta Ready,,,0.8
+ITEM-370,,Improvement,Trivial,Beta Review,,,18.1
+ITEM-370,,Improvement,Trivial,In Dev,,,5.3
+ITEM-370,,Improvement,Trivial,Open,,,14.9
+ITEM-370,,Improvement,Trivial,Prod Ready,,,10.9
+ITEM-370,,Improvement,Trivial,QA Review,,,29.8
+ITEM-370,,Improvement,Trivial,UAT Review,,,26.0
+ITEM-371,,Improvement,Trivial,Beta Ready,,,1.0
+ITEM-371,,Improvement,Trivial,Beta Review,,,1.2
+ITEM-371,,Improvement,Trivial,In Dev,,,4.8
+ITEM-371,,Improvement,Trivial,Open,,,18.1
+ITEM-371,,Improvement,Trivial,Prod Ready,,,6.3
+ITEM-371,,Improvement,Trivial,QA Review,,,36.3
+ITEM-371,,Improvement,Trivial,UAT READY,,,2.0
+ITEM-371,,Improvement,Trivial,UAT Review,,,12.7
+ITEM-372,,Improvement,Trivial,Beta Ready,,,0.7
+ITEM-372,,Improvement,Trivial,Beta Review,,,6.2
+ITEM-372,,Improvement,Trivial,In Dev,,,1.1
+ITEM-372,,Improvement,Trivial,Open,,,32.8
+ITEM-372,,Improvement,Trivial,Prod Ready,,,3.6
+ITEM-372,,Improvement,Trivial,QA Review,,,14.2
+ITEM-372,,Improvement,Trivial,UAT READY,,,0.7
+ITEM-372,,Improvement,Trivial,UAT Review,,,4.3
+ITEM-373,,New Feature,Trivial,Beta Ready,,,0.1
+ITEM-373,,New Feature,Trivial,UAT READY,,,4.7
+ITEM-374,,Story,Trivial,Beta Ready,,,0.1
+ITEM-374,,Story,Trivial,Beta Review,,,0.1
+ITEM-374,,Story,Trivial,Open,,,9.0
+ITEM-374,,Story,Trivial,Prod Ready,,,0.2
+ITEM-374,,Story,Trivial,QA Review,,,0.1
+ITEM-374,,Story,Trivial,UAT READY,,,0.8
+ITEM-375,,Story,Trivial,Beta Review,,,0.7
+ITEM-375,,Story,Trivial,In Dev,,,0.2
+ITEM-375,,Story,Trivial,Prod Ready,,,16.2
+ITEM-376,,Improvement,Trivial,Beta Ready,,,0.1
+ITEM-376,,Improvement,Trivial,Beta Review,,,3.1
+ITEM-376,,Improvement,Trivial,In Dev,,,2.9
+ITEM-376,,Improvement,Trivial,Open,,,0.2
+ITEM-376,,Improvement,Trivial,Prod Ready,,,6.0
+ITEM-376,,Improvement,Trivial,QA Review,,,0.9
+ITEM-376,,Improvement,Trivial,UAT Review,,,6.9
+ITEM-377,,Improvement,Trivial,Beta Ready,,,0.2
+ITEM-377,,Improvement,Trivial,Beta Review,,,1.9
+ITEM-377,,Improvement,Trivial,In Dev,,,3.0
+ITEM-377,,Improvement,Trivial,Open,,,0.2
+ITEM-377,,Improvement,Trivial,Prod Ready,,,8.1
+ITEM-377,,Improvement,Trivial,QA Review,,,1.0
+ITEM-377,,Improvement,Trivial,UAT READY,,,0.8
+ITEM-377,,Improvement,Trivial,UAT Review,,,5.0
+ITEM-378,,Improvement,Trivial,Beta Ready,,,2.7
+ITEM-378,,Improvement,Trivial,Beta Review,,,1.3
+ITEM-378,,Improvement,Trivial,In Dev,,,7.8
+ITEM-378,,Improvement,Trivial,Open,,,3.2
+ITEM-378,,Improvement,Trivial,Prod Ready,,,9.0
+ITEM-378,,Improvement,Trivial,QA Review,,,15.2
+ITEM-378,,Improvement,Trivial,UAT READY,,,0.1
+ITEM-378,,Improvement,Trivial,UAT Review,,,9.0
+ITEM-379,,Improvement,Trivial,Beta Ready,,,7.2
+ITEM-379,,Improvement,Trivial,Beta Review,,,5.9
+ITEM-379,,Improvement,Trivial,In Dev,,,0.1
+ITEM-379,,Improvement,Trivial,Prod Ready,,,8.8
+ITEM-379,,Improvement,Trivial,QA Review,,,1.8
+ITEM-379,,Improvement,Trivial,UAT READY,,,5.3
+ITEM-379,,Improvement,Trivial,UAT Review,,,1.8
+ITEM-380,,Improvement,Trivial,Beta Ready,,,1.8
+ITEM-380,,Improvement,Trivial,Beta Review,,,0.2
+ITEM-380,,Improvement,Trivial,In Dev,,,5.9
+ITEM-380,,Improvement,Trivial,Open,,,0.1
+ITEM-380,,Improvement,Trivial,Prod Ready,,,7.8
+ITEM-380,,Improvement,Trivial,QA Review,,,15.0
+ITEM-380,,Improvement,Trivial,UAT READY,,,21.8
+ITEM-380,,Improvement,Trivial,UAT Review,,,11.3
+ITEM-381,,Story,Trivial,Beta Review,,,9.2
+ITEM-381,,Story,Trivial,Open,,,1.9
+ITEM-381,,Story,Trivial,Prod Ready,,,0.2
+ITEM-382,,Story,Trivial,Beta Ready,,,1.0
+ITEM-382,,Story,Trivial,Beta Review,,,1.1
+ITEM-382,,Story,Trivial,In Dev,,,13.0
+ITEM-382,,Story,Trivial,Open,,,2.9
+ITEM-382,,Story,Trivial,Prod Ready,,,1.1
+ITEM-382,,Story,Trivial,QA Review,,,5.1
+ITEM-382,,Story,Trivial,UAT READY,,,0.3
+ITEM-382,,Story,Trivial,UAT Review,,,6.7
+ITEM-383,,Story,Trivial,Beta Ready,,,0.1
+ITEM-383,,Story,Trivial,Open,,,2.0
+ITEM-383,,Story,Trivial,Prod Ready,,,3.8
+ITEM-383,,Story,Trivial,UAT Review,,,3.0
+ITEM-384,,Improvement,Trivial,Beta Ready,,,0.1
+ITEM-384,,Improvement,Trivial,Beta Review,,,7.2
+ITEM-384,,Improvement,Trivial,Open,,,0.1
+ITEM-384,,Improvement,Trivial,Prod Ready,,,0.8
+ITEM-384,,Improvement,Trivial,QA Review,,,7.1
+ITEM-384,,Improvement,Trivial,UAT READY,,,1.9
+ITEM-385,,Story,Trivial,In Dev,,,2.0
+ITEM-385,,Story,Trivial,Open,,,20.8
+ITEM-385,,Story,Trivial,Prod Ready,,,1.0
+ITEM-385,,Story,Trivial,QA Review,,,0.1
+ITEM-385,,Story,Trivial,UAT READY,,,0.1
+ITEM-385,,Story,Trivial,UAT Review,,,0.9
+ITEM-386,,Improvement,Trivial,Beta Ready,,,0.9
+ITEM-386,,Improvement,Trivial,Beta Review,,,1.1
+ITEM-386,,Improvement,Trivial,In Dev,,,5.0
+ITEM-386,,Improvement,Trivial,Open,,,1.0
+ITEM-386,,Improvement,Trivial,Prod Ready,,,7.0
+ITEM-386,,Improvement,Trivial,QA Review,,,15.3
+ITEM-386,,Improvement,Trivial,UAT READY,,,7.0
+ITEM-386,,Improvement,Trivial,UAT Review,,,10.9
+ITEM-387,,Improvement,Trivial,Beta Ready,,,0.7
+ITEM-387,,Improvement,Trivial,Beta Review,,,1.2
+ITEM-387,,Improvement,Trivial,In Dev,,,5.0
+ITEM-387,,Improvement,Trivial,Open,,,1.0
+ITEM-387,,Improvement,Trivial,Prod Ready,,,6.8
+ITEM-387,,Improvement,Trivial,QA Review,,,21.3
+ITEM-387,,Improvement,Trivial,UAT READY,,,0.9
+ITEM-387,,Improvement,Trivial,UAT Review,,,11.1
+ITEM-388,,Improvement,Trivial,In Dev,,,1.9
+ITEM-388,,Improvement,Trivial,Open,,,0.4
+ITEM-388,,Improvement,Trivial,QA Review,,,1.0
+ITEM-388,,Improvement,Trivial,UAT READY,,,0.9
+ITEM-388,,Improvement,Trivial,UAT Review,,,14.3
+ITEM-389,,Story,Trivial,Open,,,4.2
+ITEM-389,,Story,Trivial,Prod Ready,,,0.1
+ITEM-389,,Story,Trivial,QA Review,,,1.8
+ITEM-390,,Story,Trivial,Beta Ready,,,0.2
+ITEM-390,,Story,Trivial,Beta Review,,,1.9
+ITEM-390,,Story,Trivial,In Dev,,,4.1
+ITEM-390,,Story,Trivial,Open,,,5.9
+ITEM-390,,Story,Trivial,Prod Ready,,,1.2
+ITEM-390,,Story,Trivial,QA Review,,,0.8
+ITEM-390,,Story,Trivial,UAT READY,,,0.3
+ITEM-390,,Story,Trivial,UAT Review,,,0.8
+ITEM-391,,Story,Trivial,Open,,,2.9
+ITEM-391,,Story,Trivial,Prod Ready,,,0.2
+ITEM-391,,Story,Trivial,UAT Review,,,0.1
+ITEM-392,,Story,Trivial,Beta Ready,,,0.2
+ITEM-392,,Story,Trivial,Beta Review,,,0.9
+ITEM-392,,Story,Trivial,In Dev,,,1.3
+ITEM-392,,Story,Trivial,Open,,,0.9
+ITEM-392,,Story,Trivial,Prod Ready,,,0.3
+ITEM-392,,Story,Trivial,QA Review,,,6.1
+ITEM-392,,Story,Trivial,UAT Review,,,0.6
+ITEM-393,,Story,Trivial,Beta Review,,,0.2
+ITEM-393,,Story,Trivial,Open,,,7.1
+ITEM-393,,Story,Trivial,Prod Ready,,,0.7
+ITEM-393,,Story,Trivial,QA Review,,,0.3
+ITEM-393,,Story,Trivial,UAT READY,,,1.7
+ITEM-393,,Story,Trivial,UAT Review,,,1.0
+ITEM-394,,Improvement,Trivial,Beta Review,,,0.8
+ITEM-394,,Improvement,Trivial,Open,,,0.9
+ITEM-394,,Improvement,Trivial,Prod Ready,,,0.3
+ITEM-394,,Improvement,Trivial,QA Review,,,3.1
+ITEM-394,,Improvement,Trivial,UAT Review,,,0.1
+ITEM-395,,Improvement,Trivial,In Dev,,,3.1
+ITEM-395,,Improvement,Trivial,Open,,,0.9
+ITEM-395,,Improvement,Trivial,Prod Ready,,,0.3
+ITEM-395,,Improvement,Trivial,UAT Review,,,1.0
+ITEM-396,,Improvement,Trivial,Beta Ready,,,2.9
+ITEM-396,,Improvement,Trivial,Beta Review,,,3.1
+ITEM-396,,Improvement,Trivial,Open,,,0.9
+ITEM-396,,Improvement,Trivial,Prod Ready,,,0.3
+ITEM-396,,Improvement,Trivial,QA Review,,,3.0
+ITEM-396,,Improvement,Trivial,UAT READY,,,1.0
+ITEM-396,,Improvement,Trivial,UAT Review,,,59.0
+ITEM-397,,Improvement,Trivial,In Dev,,,34.9
+ITEM-397,,Improvement,Trivial,Open,,,3.1
+ITEM-397,,Improvement,Trivial,Prod Ready,,,4.0
+ITEM-397,,Improvement,Trivial,QA Review,,,15.3
+ITEM-397,,Improvement,Trivial,UAT Review,,,12.7
+ITEM-398,,Improvement,Trivial,Open,,,2.9
+ITEM-398,,Improvement,Trivial,Prod Ready,,,1.3
+ITEM-398,,Improvement,Trivial,UAT Review,,,3.0
+ITEM-399,,Improvement,Trivial,In Dev,,,0.3
+ITEM-399,,Improvement,Trivial,Open,,,4.9
+ITEM-399,,Improvement,Trivial,Prod Ready,,,0.1
+ITEM-399,,Improvement,Trivial,QA Review,,,0.1
+ITEM-399,,Improvement,Trivial,UAT READY,,,0.1
+ITEM-399,,Improvement,Trivial,UAT Review,,,0.8
+ITEM-400,,Improvement,Trivial,In Dev,,,1.0
+ITEM-400,,Improvement,Trivial,Open,,,3.0
+ITEM-400,,Improvement,Trivial,Prod Ready,,,1.0
+ITEM-400,,Improvement,Trivial,QA Review,,,0.1
+ITEM-401,,Story,Trivial,Beta Ready,,,0.8
+ITEM-401,,Story,Trivial,Beta Review,,,0.1
+ITEM-401,,Story,Trivial,In Dev,,,8.8
+ITEM-401,,Story,Trivial,Open,,,0.1
+ITEM-401,,Story,Trivial,Prod Ready,,,2.2
+ITEM-401,,Story,Trivial,QA Review,,,5.0
+ITEM-401,,Story,Trivial,UAT READY,,,0.2
+ITEM-402,,Improvement,Trivial,Beta Ready,,,0.3
+ITEM-402,,Improvement,Trivial,Beta Review,,,0.6
+ITEM-402,,Improvement,Trivial,Open,,,3.0
+ITEM-402,,Improvement,Trivial,Prod Ready,,,0.4
+ITEM-402,,Improvement,Trivial,QA Review,,,4.3
+ITEM-402,,Improvement,Trivial,UAT READY,,,3.8
+ITEM-402,,Improvement,Trivial,UAT Review,,,0.8
+ITEM-403,,Improvement,Trivial,Beta Ready,,,0.1
+ITEM-403,,Improvement,Trivial,Beta Review,,,0.7
+ITEM-403,,Improvement,Trivial,In Dev,,,3.2
+ITEM-403,,Improvement,Trivial,Open,,,1.1
+ITEM-403,,Improvement,Trivial,Prod Ready,,,1.0
+ITEM-403,,Improvement,Trivial,QA Review,,,5.8
+ITEM-403,,Improvement,Trivial,UAT READY,,,0.3
+ITEM-403,,Improvement,Trivial,UAT Review,,,5.7
+ITEM-404,,Improvement,Trivial,Beta Ready,,,7.2
+ITEM-404,,Improvement,Trivial,Beta Review,,,0.7
+ITEM-404,,Improvement,Trivial,In Dev,,,3.2
+ITEM-404,,Improvement,Trivial,Open,,,1.1
+ITEM-404,,Improvement,Trivial,Prod Ready,,,1.0
+ITEM-404,,Improvement,Trivial,QA Review,,,3.0
+ITEM-404,,Improvement,Trivial,UAT READY,,,0.8
+ITEM-404,,Improvement,Trivial,UAT Review,,,0.8
+ITEM-405,,Improvement,Trivial,Beta Ready,,,6.3
+ITEM-405,,Improvement,Trivial,Beta Review,,,0.7
+ITEM-405,,Improvement,Trivial,In Dev,,,3.2
+ITEM-405,,Improvement,Trivial,Open,,,1.1
+ITEM-405,,Improvement,Trivial,Prod Ready,,,1.0
+ITEM-405,,Improvement,Trivial,QA Review,,,3.9
+ITEM-405,,Improvement,Trivial,UAT READY,,,1.1
+ITEM-405,,Improvement,Trivial,UAT Review,,,0.6
+ITEM-406,,Improvement,Trivial,Open,,,0.1
+ITEM-406,,Improvement,Trivial,Prod Ready,,,0.4
+ITEM-406,,Improvement,Trivial,QA Review,,,4.3
+ITEM-406,,Improvement,Trivial,UAT READY,,,3.6
+ITEM-406,,Improvement,Trivial,UAT Review,,,2.0
+ITEM-407,,Improvement,Trivial,Beta Ready,,,1.3
+ITEM-407,,Improvement,Trivial,Beta Review,,,0.6
+ITEM-407,,Improvement,Trivial,In Dev,,,0.1
+ITEM-407,,Improvement,Trivial,Open,,,0.2
+ITEM-407,,Improvement,Trivial,Prod Ready,,,0.4
+ITEM-407,,Improvement,Trivial,QA Review,,,0.1
+ITEM-407,,Improvement,Trivial,UAT READY,,,7.7
+ITEM-408,,Improvement,Trivial,Beta Ready,,,7.2
+ITEM-408,,Improvement,Trivial,Beta Review,,,0.8
+ITEM-408,,Improvement,Trivial,Open,,,3.3
+ITEM-408,,Improvement,Trivial,Prod Ready,,,6.3
+ITEM-408,,Improvement,Trivial,QA Review,,,3.0
+ITEM-408,,Improvement,Trivial,UAT READY,,,1.8
+ITEM-409,,Improvement,Trivial,Beta Ready,,,0.4
+ITEM-409,,Improvement,Trivial,Beta Review,,,0.6
+ITEM-409,,Improvement,Trivial,In Dev,,,3.2
+ITEM-409,,Improvement,Trivial,Prod Ready,,,0.4
+ITEM-409,,Improvement,Trivial,QA Review,,,2.8
+ITEM-409,,Improvement,Trivial,UAT READY,,,1.1
+ITEM-409,,Improvement,Trivial,UAT Review,,,0.8
+ITEM-410,,Improvement,Trivial,Beta Ready,,,7.2
+ITEM-410,,Improvement,Trivial,Beta Review,,,0.8
+ITEM-410,,Improvement,Trivial,Open,,,3.2
+ITEM-410,,Improvement,Trivial,Prod Ready,,,6.3
+ITEM-410,,Improvement,Trivial,QA Review,,,3.0
+ITEM-410,,Improvement,Trivial,UAT READY,,,1.7
+ITEM-411,,Improvement,Trivial,Beta Ready,,,6.2
+ITEM-411,,Improvement,Trivial,Beta Review,,,0.8
+ITEM-411,,Improvement,Trivial,In Dev,,,4.2
+ITEM-411,,Improvement,Trivial,Open,,,3.0
+ITEM-411,,Improvement,Trivial,Prod Ready,,,6.3
+ITEM-411,,Improvement,Trivial,QA Review,,,1.1
+ITEM-411,,Improvement,Trivial,UAT Review,,,0.6
+ITEM-412,,Story,Trivial,Beta Ready,,,0.8
+ITEM-412,,Story,Trivial,Beta Review,,,0.1
+ITEM-412,,Story,Trivial,Open,,,0.2
+ITEM-412,,Story,Trivial,Prod Ready,,,2.8
+ITEM-412,,Story,Trivial,QA Review,,,3.0
+ITEM-413,,Story,Trivial,Beta Ready,,,0.1
+ITEM-413,,Story,Trivial,Beta Review,,,0.8
+ITEM-413,,Story,Trivial,In Dev,,,2.2
+ITEM-413,,Story,Trivial,Open,,,2.0
+ITEM-413,,Story,Trivial,Prod Ready,,,6.3
+ITEM-413,,Story,Trivial,QA Review,,,3.8
+ITEM-413,,Story,Trivial,UAT READY,,,0.3
+ITEM-413,,Story,Trivial,UAT Review,,,0.7
+ITEM-414,,Story,Trivial,Beta Ready,,,0.1
+ITEM-414,,Story,Trivial,Beta Review,,,0.8
+ITEM-414,,Story,Trivial,In Dev,,,2.2
+ITEM-414,,Story,Trivial,Open,,,2.0
+ITEM-414,,Story,Trivial,Prod Ready,,,6.3
+ITEM-414,,Story,Trivial,QA Review,,,4.1
+ITEM-414,,Story,Trivial,UAT Review,,,0.8
+ITEM-415,,Improvement,Major,Open,,,3.0
+ITEM-415,,Improvement,Major,Prod Ready,,,10.7
+ITEM-416,,Improvement,Critical,Beta Review,,,1.7
+ITEM-416,,Improvement,Critical,Open,,,6.1
+ITEM-416,,Improvement,Critical,Prod Ready,,,8.0
+ITEM-416,,Improvement,Critical,UAT Review,,,7.1

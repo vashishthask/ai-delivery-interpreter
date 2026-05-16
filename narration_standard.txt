@@ -1,0 +1,18 @@
+Generated : 2026-05-16 21:08
+Variant   : standard
+Model     : llama-3.3-70b-versatile
+
+**BOTTLENECK ANALYSIS**
+
+The primary constraint in this delivery system is the "Open" stage, where issues spend a median of 6.0 days and a mean of 19.2 days, with a maximum of 462.0 days. The significant gap between the median and mean durations indicates that this is a tail problem, where a small number of issues get stuck for an extremely long time, rather than a consistent slowness across all issues. This pattern suggests that the team may be struggling with prioritization, gating, or intake processes, which are common organizational or structural causes in large enterprises. The high-variance pattern across multiple stages, including "Open", "Code Review", "UAT Review", "Beta Ready", "Beta Review", and "Prod Ready", suggests that the team's work is not well-governed or prioritized, with issues regularly getting stuck in various stages. This may be due to inadequate workflow design, insufficient capacity, or lack of clear prioritization guidelines.
+
+**QUESTIONS TO ASK THE TEAM**
+
+1. What are the criteria for moving issues from the "Open" stage to "In Dev", and are these criteria consistently applied?
+2. How do you currently prioritize issues in the "Open" stage, and are there any specific challenges or bottlenecks in this process?
+3. Can you walk us through the workflow and handoffs between "UAT Review" and "Beta Ready", and where do you think issues are getting stuck in this process?
+4. What metrics or feedback mechanisms do you have in place to monitor and address issues that are stuck in any stage for an extended period?
+
+**CIO SUMMARY**
+
+The primary constraint in our delivery system is the "Open" stage, where issues spend an average of 19.2 days, with some issues stuck for as long as 462 days. This bottleneck is likely caused by inadequate prioritization and gating processes, which are common challenges in large enterprises. To address this, I recommend focusing on streamlining our intake and prioritization processes, ensuring that we have clear criteria for moving issues from "Open" to "In Dev" and that these criteria are consistently applied. By addressing this constraint, we can reduce the overall lead time and improve the efficiency of our delivery system.

@@ -1,0 +1,197 @@
+
+======================================================================
+RUN: 2026-05-05 22:14   VARIANT: standard   MODEL: llama-3.3-70b-versatile
+======================================================================
+NOTES: (none)
+
+OUTPUT:
+**BOTTLENECK ANALYSIS**
+
+The primary constraint in this delivery system is the Prod Review stage, where issues spend a median of 12.4 days and a mean of 34.1 days, with a maximum of 392.0 days. The significant gap between the median and mean suggests that this is not just a consistent slowness, but a tail problem where some issues get stuck for an extremely long time. This pattern is likely caused by organisational or structural issues, such as inadequate prioritisation, insufficient resources, or unclear acceptance criteria. The high-variance pattern across multiple stages, including Open, In Dev, QA Review, and others, suggests that the team's work is not well-governed or prioritised, leading to issues getting stuck in various stages. This could be due to a lack of clear goals, inadequate feedback mechanisms, or insufficient visibility into the delivery pipeline.
+
+**QUESTIONS TO ASK THE TEAM**
+
+1. What specific factors contribute to the significant variability in lead times, particularly in the Prod Review stage, where some issues spend up to 392 days?
+2. How do you currently prioritise issues, and what criteria do you use to determine which issues to focus on, given the high number of Major-priority issues stuck in Prod Review?
+3. What mechanisms are in place to provide feedback to developers and other stakeholders when issues get stuck in certain stages, such as Open or In Dev, and how can these be improved?
+4. How do you plan to address the high percentage of issues that spend time On Hold, and what changes can be made to reduce the number of issues being reopened due to quality or scope issues?
+
+**CIO SUMMARY**
+
+The primary constraint in our delivery system is the Prod Review stage, where issues spend an average of 34.1 days, with some issues getting stuck for nearly a year. This bottleneck is likely caused by organisational issues, such as inadequate prioritisation or insufficient resources, rather than technical problems. To address this, I recommend focusing on improving the governance and prioritisation of our delivery pipeline, including establishing clear goals and feedback mechanisms. By addressing these issues, we can reduce the variability in lead times and improve the overall efficiency of our delivery system.
+
+OBSERVATION (fill in manually after reviewing):
+  - Did it name the right bottleneck?         Y / N / Partially
+  - Were the questions useful or generic?      1=generic  2=ok  3=useful
+  - Would you send the CIO paragraph?         Y / Needs editing / No
+  - Any hallucinations or wrong framing?
+  - What would you change in the prompt?
+======================================================================
+
+======================================================================
+RUN: 2026-05-06 10:47   VARIANT: standard   MODEL: llama-3.3-70b-versatile
+======================================================================
+NOTES: (none)
+
+OUTPUT:
+**BOTTLENECK ANALYSIS**
+
+The primary constraint in this delivery system is the Prod Review stage, where issues spend a median of 12.4 days and a mean of 34.1 days. The significant gap between the median and mean suggests that this is not just a consistent slowness, but rather a tail problem where some issues get stuck for a very long time. The fact that 284 out of 299 Improvement issues, 81 out of 86 Story issues, and 27 out of 30 New Feature issues pass through this stage suggests that it is a bottleneck for a wide range of work types. The high-variance pattern across multiple stages, including Open, In Dev, QA Review, and others, suggests that the team's work is not well-governed or prioritized, leading to issues getting stuck in various stages. This pattern is likely caused by organizational or structural issues, such as inadequate review processes, insufficient resources, or unclear priorities.
+
+**QUESTIONS TO ASK THE TEAM**
+
+1. What are the specific criteria that must be met for an issue to pass through the Prod Review stage, and are these criteria consistently applied?
+2. How do you currently prioritize issues in the Open stage, and are there any constraints or bottlenecks that prevent issues from moving forward in a timely manner?
+3. Can you walk us through the typical workflow and handoffs between stages, and where do you see opportunities for streamlining or eliminating unnecessary steps?
+4. How do you currently measure and track the performance of the Prod Review stage, and what metrics or KPIs do you use to identify and address bottlenecks or issues?
+
+**CIO SUMMARY**
+
+The primary constraint in our delivery system is the Prod Review stage, where issues spend a median of 12.4 days and a mean of 34.1 days, with some issues getting stuck for as long as 392 days. This bottleneck is likely caused by inadequate review processes, insufficient resources, or unclear priorities, and is affecting a wide range of work types. To address this issue, I recommend focusing on streamlining and improving the Prod Review process, including clarifying criteria, increasing resources, and implementing more effective prioritization and governance mechanisms. By addressing this constraint, we can significantly improve the overall efficiency and effectiveness of our delivery system.
+
+OBSERVATION (fill in manually after reviewing):
+  - Did it name the right bottleneck?         Y / N / Partially
+  - Were the questions useful or generic?      1=generic  2=ok  3=useful
+  - Would you send the CIO paragraph?         Y / Needs editing / No
+  - Any hallucinations or wrong framing?
+  - What would you change in the prompt?
+======================================================================
+
+======================================================================
+RUN: 2026-05-12 21:11   VARIANT: standard   MODEL: llama-3.3-70b-versatile
+======================================================================
+NOTES: (none)
+
+OUTPUT:
+**BOTTLENECK ANALYSIS**
+The primary constraint in this delivery system is the Open stage, where the median time spent is 6.0 days, but the mean time spent is 19.2 days, indicating a significant gap between the typical duration and the average duration. This discrepancy suggests that while some issues move quickly through the Open stage, others get stuck for an extended period, creating a tail problem. The high variance in this stage, with a maximum of 462 days, implies that the team's workflow is prone to interruptions, dependencies, or unclear priorities, which are likely caused by organisational or structural factors, such as inadequate resource allocation, unclear requirements, or insufficient prioritisation. The fact that this pattern is not isolated to the Open stage, but is also observed in other stages like Code Review, UAT Review, and Beta Review, suggests that the team's work is governed by a complex set of priorities, dependencies, and handoffs, which can lead to delays and variability in the delivery pipeline.
+
+**QUESTIONS TO ASK THE TEAM**
+1. What are the specific factors that contribute to the significant variance in the Open stage, and how can we address them to reduce the lead time?
+2. How do the team's prioritisation and governance processes impact the flow of work through the delivery pipeline, and are there opportunities to simplify or streamline these processes?
+3. What are the root causes of the notable outliers, such as ITEM-063 and ITEM-223, and how can we prevent similar issues from getting stuck in the future?
+4. How can the team leverage data-driven insights to inform decision-making and optimise the delivery pipeline, rather than relying on anecdotal evidence or intuition?
+
+**CIO SUMMARY**
+The primary constraint in our delivery system is the Open stage, where issues are spending a median of 6 days, but an average of 19 days, resulting in a significant bottleneck that is likely caused by organisational and structural factors. This bottleneck is not only affecting the Open stage but also has a ripple effect on other stages, leading to high variance and delays in the delivery pipeline. To address this, I recommend focusing on streamlining our prioritisation and governance processes to reduce the lead time and variability in the Open stage. By doing so, we can unlock significant improvements in our delivery pipeline and enhance our overall agility and responsiveness to changing market conditions.
+
+OBSERVATION (fill in manually after reviewing):
+  - Did it name the right bottleneck?         Y / N / Partially
+  - Were the questions useful or generic?      1=generic  2=ok  3=useful
+  - Would you send the CIO paragraph?         Y / Needs editing / No
+  - Any hallucinations or wrong framing?
+  - What would you change in the prompt?
+======================================================================
+
+======================================================================
+RUN: 2026-05-12 21:26   VARIANT: standard   MODEL: llama-3.3-70b-versatile
+======================================================================
+NOTES: (none)
+
+OUTPUT:
+**BOTTLENECK ANALYSIS**
+
+The primary constraint in this delivery system is the Open stage, with a median duration of 6.0 days and a mean duration of 19.2 days. The significant gap between the median and mean suggests that work gets stuck in this stage, and it is not a consistent slowness, but rather a tail problem where a small number of issues are causing a large proportion of the delay. This pattern is likely caused by organizational or structural issues, such as inadequate prioritization, insufficient capacity, or unclear requirements. The high-variance pattern across multiple stages, including Open, Code Review, UAT Review, Beta Ready, Beta Review, and Prod Ready, suggests that the team's work is not well-governed or prioritized, leading to inconsistent and unpredictable flow. This variability may be due to a lack of clear priorities, inadequate resource allocation, or insufficient visibility into the workflow.
+
+**QUESTIONS TO ASK THE TEAM**
+
+1. What are the criteria used to prioritize issues in the Open stage, and how are they aligned with organizational goals and objectives?
+2. How do you currently manage and allocate resources to address the variability in stage durations, particularly in the Open and In Dev stages?
+3. What processes are in place to ensure that issues are properly defined and ready for development before being moved out of the Open stage?
+4. How do you track and address the root causes of issues that get stuck in the Open stage, such as ITEM-063, ITEM-112, and ITEM-205, which were stuck for over 200 days?
+
+**CIO SUMMARY**
+
+The primary constraint in our delivery system is the Open stage, where issues are stuck for a median of 6.0 days and a mean of 19.2 days, with a maximum duration of 462 days. This bottleneck is likely caused by inadequate prioritization and insufficient capacity, leading to a tail problem where a small number of issues are causing a large proportion of the delay. To address this, I recommend focusing on improving the prioritization and governance of work in the Open stage, including clarifying criteria for prioritization and ensuring that issues are properly defined and ready for development before being moved forward. By addressing this constraint, we can improve the overall flow and efficiency of our delivery system.
+
+OBSERVATION (fill in manually after reviewing):
+  - Did it name the right bottleneck?         Y / N / Partially
+  - Were the questions useful or generic?      1=generic  2=ok  3=useful
+  - Would you send the CIO paragraph?         Y / Needs editing / No
+  - Any hallucinations or wrong framing?
+  - What would you change in the prompt?
+======================================================================
+
+======================================================================
+RUN: 2026-05-12 21:28   VARIANT: standard   MODEL: llama-3.3-70b-versatile
+======================================================================
+NOTES: (none)
+
+OUTPUT:
+**BOTTLENECK ANALYSIS**
+The primary constraint in this delivery system is the "Open" stage, where issues spend a median of 6.0 days and a mean of 19.2 days, with a maximum of 462.0 days. The gap between the median and mean suggests that this is a tail problem, where a small number of issues get stuck for a very long time, rather than consistent slowness across all issues. This pattern is likely caused by organisational or structural factors, such as inadequate prioritisation, insufficient resources, or unclear requirements. The high-variance pattern across multiple stages, including "Open", "Code Review", "UAT Review", "Beta Ready", "Beta Review", and "Prod Ready", suggests that the team's work is not well-governed or prioritised, leading to issues getting stuck in various stages. This could be due to inadequate workflow design, insufficient feedback loops, or inadequate visibility into workflow blockages.
+
+**QUESTIONS TO ASK THE TEAM**
+1. What are the underlying causes of the significant variance in stage durations, particularly in the "Open" and "In Dev" stages?
+2. How do you currently prioritize issues in the "Open" stage, and are there any opportunities to improve this process to reduce the likelihood of issues getting stuck?
+3. What feedback loops are in place to identify and address issues that are stuck in various stages, and how can these be improved to reduce the maximum stage duration?
+4. Are there any existing metrics or dashboards that provide visibility into workflow blockages, and if not, what would be the most effective way to implement these to improve workflow governance?
+
+**CIO SUMMARY**
+The primary constraint in our delivery system is the "Open" stage, where issues spend a mean of 19.2 days, with a maximum of 462.0 days, indicating a significant tail problem. This is likely caused by inadequate prioritisation and insufficient resources, leading to issues getting stuck for extended periods. To address this, I recommend focusing on improving workflow governance and prioritisation, particularly in the "Open" stage, to reduce the variance in stage durations and improve overall delivery efficiency. By doing so, we can reduce the likelihood of issues getting stuck and improve our ability to deliver value to our customers in a timely manner.
+
+OBSERVATION (fill in manually after reviewing):
+  - Did it name the right bottleneck?         Y / N / Partially
+  - Were the questions useful or generic?      1=generic  2=ok  3=useful
+  - Would you send the CIO paragraph?         Y / Needs editing / No
+  - Any hallucinations or wrong framing?
+  - What would you change in the prompt?
+======================================================================
+
+======================================================================
+RUN: 2026-05-12 21:29   VARIANT: standard   MODEL: llama-3.3-70b-versatile
+======================================================================
+NOTES: (none)
+
+OUTPUT:
+**BOTTLENECK ANALYSIS**
+
+The primary constraint in this delivery system is the "Open" stage, where issues spend a median of 6.0 days and a mean of 19.2 days. The significant gap between the median and mean suggests that this is not a consistent slowness, but rather a tail problem where some issues get stuck for a very long time. The presence of notable outliers, such as ITEM-063 stuck for 462 days in the "Open" stage, further supports this observation. The likely organisational or structural causes of this pattern in a large enterprise could be related to inadequate prioritisation, insufficient resources, or unclear requirements. The high-variance pattern across multiple stages, including "Open", "Code Review", "UAT Review", and others, suggests that the team's work is not well-governed or prioritised, leading to inconsistent flow and frequent delays.
+
+**QUESTIONS TO ASK THE TEAM**
+
+1. What are the specific reasons why issues like ITEM-063 and ITEM-112 get stuck in the "Open" stage for hundreds of days, and how can we address these root causes?
+2. How do you currently prioritize issues in the "Open" stage, and are there any changes that could be made to reduce the time spent in this stage?
+3. Can you walk us through the current workflow and handoffs between stages, and where do you think there are opportunities to streamline or improve the process?
+4. How do you currently measure and track the flow of work through the different stages, and are there any metrics or KPIs that you think would be useful to add or track?
+
+**CIO SUMMARY**
+
+The primary constraint in our delivery system is the "Open" stage, where issues spend a median of 6.0 days and a mean of 19.2 days, with some issues getting stuck for hundreds of days. This suggests a tail problem caused by inadequate prioritisation, insufficient resources, or unclear requirements. To address this, I recommend focusing on improving the governance and prioritisation of work in the "Open" stage, including implementing more effective triage and prioritisation processes. By doing so, we can reduce the time spent in this stage and improve the overall flow of work through the delivery pipeline.
+
+OBSERVATION (fill in manually after reviewing):
+  - Did it name the right bottleneck?         Y / N / Partially
+  - Were the questions useful or generic?      1=generic  2=ok  3=useful
+  - Would you send the CIO paragraph?         Y / Needs editing / No
+  - Any hallucinations or wrong framing?
+  - What would you change in the prompt?
+======================================================================
+
+======================================================================
+RUN: 2026-05-16 21:08   VARIANT: standard   MODEL: llama-3.3-70b-versatile
+======================================================================
+NOTES: (none)
+
+OUTPUT:
+**BOTTLENECK ANALYSIS**
+
+The primary constraint in this delivery system is the "Open" stage, where issues spend a median of 6.0 days and a mean of 19.2 days, with a maximum of 462.0 days. The significant gap between the median and mean durations indicates that this is a tail problem, where a small number of issues get stuck for an extremely long time, rather than a consistent slowness across all issues. This pattern suggests that the team may be struggling with prioritization, gating, or intake processes, which are common organizational or structural causes in large enterprises. The high-variance pattern across multiple stages, including "Open", "Code Review", "UAT Review", "Beta Ready", "Beta Review", and "Prod Ready", suggests that the team's work is not well-governed or prioritized, with issues regularly getting stuck in various stages. This may be due to inadequate workflow design, insufficient capacity, or lack of clear prioritization guidelines.
+
+**QUESTIONS TO ASK THE TEAM**
+
+1. What are the criteria for moving issues from the "Open" stage to "In Dev", and are these criteria consistently applied?
+2. How do you currently prioritize issues in the "Open" stage, and are there any specific challenges or bottlenecks in this process?
+3. Can you walk us through the workflow and handoffs between "UAT Review" and "Beta Ready", and where do you think issues are getting stuck in this process?
+4. What metrics or feedback mechanisms do you have in place to monitor and address issues that are stuck in any stage for an extended period?
+
+**CIO SUMMARY**
+
+The primary constraint in our delivery system is the "Open" stage, where issues spend an average of 19.2 days, with some issues stuck for as long as 462 days. This bottleneck is likely caused by inadequate prioritization and gating processes, which are common challenges in large enterprises. To address this, I recommend focusing on streamlining our intake and prioritization processes, ensuring that we have clear criteria for moving issues from "Open" to "In Dev" and that these criteria are consistently applied. By addressing this constraint, we can reduce the overall lead time and improve the efficiency of our delivery system.
+
+OBSERVATION (fill in manually after reviewing):
+  - Did it name the right bottleneck?         Y / N / Partially
+  - Were the questions useful or generic?      1=generic  2=ok  3=useful
+  - Would you send the CIO paragraph?         Y / Needs editing / No
+  - Any hallucinations or wrong framing?
+  - What would you change in the prompt?
+======================================================================

@@ -1,0 +1,59 @@
+DELIVERY METRICS SUMMARY
+Period        : NaT to NaT
+Total issues  : 416
+Issue types   : {'Improvement': 299, 'Story': 86, 'New Feature': 30, 'Incident': 1}
+Priorities    : {'Major': 289, 'Trivial': 115, 'Critical': 9, 'Blocker': 2, 'Minor': 1}
+
+LEAD TIME (days, first status entry to final exit)
+  Median : nan
+  Mean   : nan
+  P90    : nan
+  Max    : nan
+
+STAGE DURATIONS (days) — delivery pipeline stages only
+Stage                    Median     Mean      P90      Max
+--------------------------------------------------------
+Open                        6.0     19.2     49.9    462.0
+In Dev                      4.8     13.3     26.9    302.2
+Code Review                 1.6      5.7     18.1     29.2
+QA Review                   4.2      8.8     24.3     86.1
+UAT READY                   0.8      1.8      4.2     24.3
+UAT Review                  4.1     12.4     29.2    201.0
+Beta Ready                  0.9      3.2      7.0     53.9
+Beta Review                 1.8      9.1     30.3    165.5
+Prod Ready                  3.4     10.1     24.6    167.3
+
+PRIMARY BOTTLENECK
+  Stage  : Open
+  Median : 6.0 days
+  Mean   : 19.2 days
+  P90    : 49.9 days
+  Max    : 462.0 days
+  Issue types in this stage : {'Improvement': 283, 'Story': 82, 'New Feature': 26, 'Incident': 1}
+  Priorities in this stage  : {'Major': 270, 'Trivial': 110, 'Critical': 9, 'Blocker': 2, 'Minor': 1}
+
+SECOND SLOWEST STAGE
+  Stage  : In Dev
+  Median : 4.8 days
+
+HIGH-VARIANCE STAGES (mean > 3x median — items regularly get stuck here)
+  Open: median 6.0d / mean 19.2d / max 462.0d
+  Code Review: median 1.6d / mean 5.7d / max 29.2d
+  UAT Review: median 4.1d / mean 12.4d / max 201.0d
+  Beta Ready: median 0.9d / mean 3.2d / max 53.9d
+  Beta Review: median 1.8d / mean 9.1d / max 165.5d
+  Prod Ready: median 3.4d / mean 10.1d / max 167.3d
+
+FLOW FRICTION
+  0.0% of issues spent time On Hold (median 0 days when on hold)
+  0.0% of issues were reopened (0 items) — indicates quality or scope issues
+
+NOTABLE OUTLIERS (issues stuck >2x P90 in a single stage)
+  ITEM-063 stuck 462 days in Open (New Feature, Major)
+  ITEM-223 stuck 302 days in In Dev (Improvement, Major)
+  ITEM-112 stuck 274 days in Open (Improvement, Major)
+  ITEM-205 stuck 250 days in Open (Story, Major)
+  ITEM-204 stuck 246 days in In Dev (Story, Major)
+  ITEM-206 stuck 236 days in In Dev (Story, Major)
+  ITEM-034 stuck 201 days in UAT Review (Improvement, Major)
+  ITEM-054 stuck 192 days in UAT Review (Improvement, Major)
